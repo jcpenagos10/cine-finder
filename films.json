@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:58+00:00",
+ "updated": "2026-12-31T14:13+00:00",
  "films": [
   {
    "tmdb_id": 1003596,
@@ -14,8 +14,8 @@
     "Adventure"
    ],
    "imdb_id": "tt21357150",
-   "popularity": 922.7018,
-   "tmdb": 6.5,
+   "popularity": 919.2383,
+   "tmdb": 6.502,
    "imdb": 6.9,
    "imdb_votes": 108829,
    "rt": null,
@@ -53,16 +53,16 @@
    "recs": [
     299536,
     447365,
+    141052,
     453395,
+    617126,
     271110,
     10138,
     283995,
     640146,
     609681,
     127585,
-    99861,
-    986056,
-    524434
+    99861
    ]
   },
   {
@@ -78,8 +78,8 @@
     "Action"
    ],
    "imdb_id": "tt31378509",
-   "popularity": 299.4774,
-   "tmdb": 7.408,
+   "popularity": 314.2879,
+   "tmdb": 7.407,
    "imdb": 7.9,
    "imdb_votes": 38662,
    "rt": null,
@@ -115,11 +115,11 @@
     934632,
     54138,
     339964,
-    848326,
+    841,
     262504,
     559581,
     1895,
-    299687
+    2164
    ]
   },
   {
@@ -134,8 +134,8 @@
     "Crime"
    ],
    "imdb_id": "tt36408401",
-   "popularity": 232.0608,
-   "tmdb": 7.3,
+   "popularity": 219.1511,
+   "tmdb": 7.246,
    "imdb": 7.7,
    "imdb_votes": 8527,
    "rt": 77.0,
@@ -157,7 +157,6 @@
     212872,
     315905,
     323114,
-    325828,
     325844
    ],
    "people": [
@@ -171,15 +170,15 @@
     280180,
     680,
     290250,
-    109439,
-    2321,
     877817,
-    50022,
+    2321,
+    109439,
     90,
+    50022,
     943,
+    9846,
     13612,
-    9932,
-    9846
+    573435
    ]
   },
   {
@@ -196,8 +195,8 @@
     "Action"
    ],
    "imdb_id": "tt26735127",
-   "popularity": 215.5402,
-   "tmdb": 6.915,
+   "popularity": 221.831,
+   "tmdb": 6.958,
    "imdb": 6.2,
    "imdb_votes": 6558,
    "rt": null,
@@ -235,16 +234,75 @@
     408648,
     1007757,
     621870,
-    413658,
     400160,
-    68735
+    68735,
+    24833
+   ]
+  },
+  {
+   "tmdb_id": 1562642,
+   "title": "Ghost Soldier",
+   "release_date": "2026-11-27",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+   "runtime": 90,
+   "genres": [
+    "Action",
+    "Thriller",
+    "War"
+   ],
+   "imdb_id": "tt38686316",
+   "popularity": 197.1112,
+   "tmdb": 7.6,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": 40.0,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+   "original_title": null,
+   "kw": [
+    11259,
+    13116,
+    179867,
+    181112,
+    185994,
+    214910,
+    223539,
+    281585,
+    297751,
+    325837,
+    337188,
+    361421
+   ],
+   "people": [
+    125324,
+    8767,
+    2786277,
+    52442,
+    74242
+   ],
+   "recs": [
+    1371151,
+    717930,
+    9268,
+    15379,
+    324670,
+    1641319,
+    11358,
+    628900,
+    468362,
+    20681,
+    1103,
+    461053
    ]
   },
   {
    "tmdb_id": 1145110,
    "title": "King",
-   "release_date": "2027-01-01",
-   "year": "2027",
+   "release_date": "2026-12-24",
+   "year": "2026",
    "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
    "runtime": 197,
    "genres": [
@@ -252,7 +310,7 @@
     "Thriller"
    ],
    "imdb_id": "tt28228084",
-   "popularity": 200.0764,
+   "popularity": 186.6933,
    "tmdb": 5.7,
    "imdb": null,
    "imdb_votes": null,
@@ -299,132 +357,6 @@
    ]
   },
   {
-   "tmdb_id": 1562642,
-   "title": "Ghost Soldier",
-   "release_date": "2026-11-27",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-   "runtime": 90,
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "imdb_id": "tt38686316",
-   "popularity": 195.9293,
-   "tmdb": 7.582,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": 40.0,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-   "original_title": null,
-   "kw": [
-    11259,
-    13116,
-    179867,
-    181112,
-    185994,
-    214910,
-    223539,
-    281585,
-    297751,
-    325837,
-    337188,
-    361421
-   ],
-   "people": [
-    125324,
-    8767,
-    2786277,
-    52442,
-    74242
-   ],
-   "recs": [
-    1371151,
-    9268,
-    628900,
-    347375,
-    27342,
-    1641319,
-    42023,
-    8078,
-    324670,
-    1018247,
-    1093995,
-    520016
-   ]
-  },
-  {
-   "tmdb_id": 940009,
-   "title": "Ray Gunn",
-   "release_date": "2026-12-04",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-   "runtime": 120,
-   "genres": [
-    "Animation",
-    "Science Fiction",
-    "Crime",
-    "Mystery"
-   ],
-   "imdb_id": "tt18270542",
-   "popularity": 129.195,
-   "tmdb": 7.856,
-   "imdb": 7.5,
-   "imdb_votes": 3300,
-   "rt": 90.0,
-   "metacritic": 72.0,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-   "original_title": null,
-   "kw": [
-    1326,
-    391,
-    1280,
-    3490,
-    1003,
-    703,
-    4565,
-    3249,
-    9193,
-    9951,
-    9728,
-    12026,
-    14544,
-    155790,
-    161919,
-    185525,
-    189113,
-    191256,
-    207046,
-    207268
-   ],
-   "people": [
-    7087,
-    6807,
-    1245,
-    2887,
-    21127
-   ],
-   "recs": [
-    75612,
-    7450,
-    158852,
-    9928,
-    354857,
-    16577,
-    1003580,
-    618354,
-    14919,
-    84329,
-    1267,
-    698687
-   ]
-  },
-  {
    "tmdb_id": 1421903,
    "title": "Werwulf",
    "release_date": "2027-01-01",
@@ -435,8 +367,8 @@
     "Horror"
    ],
    "imdb_id": "tt35514120",
-   "popularity": 130.1895,
-   "tmdb": 7.7,
+   "popularity": 133.6299,
+   "tmdb": 7.61,
    "imdb": 7.6,
    "imdb_votes": 6982,
    "rt": null,
@@ -476,6 +408,7 @@
    ],
    "recs": [
     26774,
+    17898,
     7978,
     30137,
     310131,
@@ -483,10 +416,77 @@
     2662,
     27970,
     49763,
+    29052,
     1086747,
-    632357,
-    588,
-    20481
+    588
+   ]
+  },
+  {
+   "tmdb_id": 940009,
+   "title": "Ray Gunn",
+   "release_date": "2026-12-04",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+   "runtime": 120,
+   "genres": [
+    "Animation",
+    "Science Fiction",
+    "Crime",
+    "Mystery"
+   ],
+   "imdb_id": "tt18270542",
+   "popularity": 123.1395,
+   "tmdb": 7.834,
+   "imdb": 7.5,
+   "imdb_votes": 3300,
+   "rt": 90.0,
+   "metacritic": 72.0,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+   "original_title": null,
+   "kw": [
+    1326,
+    391,
+    1280,
+    3490,
+    703,
+    4565,
+    3249,
+    9840,
+    9951,
+    9728,
+    155790,
+    185525,
+    189113,
+    191256,
+    207046,
+    207268,
+    214481,
+    214715,
+    214730,
+    236189
+   ],
+   "people": [
+    7087,
+    6807,
+    1245,
+    2887,
+    21127
+   ],
+   "recs": [
+    75612,
+    7450,
+    618354,
+    14919,
+    158852,
+    464882,
+    17009,
+    354857,
+    16577,
+    42228,
+    457840,
+    366924
    ]
   },
   {
@@ -494,15 +494,15 @@
    "title": "Focker In-Law",
    "release_date": "2026-11-25",
    "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
-   "runtime": 106,
+   "poster": "https://image.tmdb.org/t/p/w342/3WtMvpa21veH78hTvXATpuyA2N.jpg",
+   "runtime": 105,
    "genres": [
     "Comedy",
     "Romance"
    ],
    "imdb_id": "tt34966140",
-   "popularity": 80.5156,
-   "tmdb": 6.9,
+   "popularity": 96.3758,
+   "tmdb": 6.8,
    "imdb": 6.3,
    "imdb_votes": 12856,
    "rt": 38.0,
@@ -531,18 +531,70 @@
     61263
    ],
    "recs": [
-    31674,
     31996,
     4967,
     11846,
+    583083,
     11775,
     1167725,
     800301,
-    525041,
-    1433842,
+    43799,
     693,
-    1176139,
-    15590
+    1433842,
+    15590,
+    525041
+   ]
+  },
+  {
+   "tmdb_id": 1301248,
+   "title": "Between 2 Families",
+   "release_date": "2026-12-03",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
+   "runtime": 137,
+   "genres": [
+    "Comedy"
+   ],
+   "imdb_id": "tt43350807",
+   "popularity": 59.6952,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+   "original_title": "2 Aile Arasında",
+   "kw": [
+    5809,
+    6038,
+    18035,
+    240367,
+    319993,
+    325762,
+    325769
+   ],
+   "people": [
+    145509,
+    115011,
+    106785,
+    97276,
+    1452408
+   ],
+   "recs": [
+    477313,
+    87567,
+    664593,
+    26798,
+    691683,
+    1248226,
+    9687,
+    353616,
+    11157,
+    2758,
+    425134,
+    323675
    ]
   },
   {
@@ -560,8 +612,8 @@
     "Comedy"
    ],
    "imdb_id": "tt2321555",
-   "popularity": 53.9465,
-   "tmdb": 7.016,
+   "popularity": 49.1838,
+   "tmdb": 7.1,
    "imdb": 6.5,
    "imdb_votes": 3165,
    "rt": 50.0,
@@ -614,58 +666,6 @@
    ]
   },
   {
-   "tmdb_id": 1301248,
-   "title": "Between 2 Families",
-   "release_date": "2026-12-03",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
-   "runtime": 137,
-   "genres": [
-    "Comedy"
-   ],
-   "imdb_id": "tt43350807",
-   "popularity": 60.8445,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
-   "original_title": "2 Aile Arasında",
-   "kw": [
-    5809,
-    6038,
-    18035,
-    240367,
-    319993,
-    325762,
-    325769
-   ],
-   "people": [
-    145509,
-    115011,
-    106785,
-    97276,
-    1452408
-   ],
-   "recs": [
-    477313,
-    87567,
-    26798,
-    691683,
-    606413,
-    1248226,
-    9687,
-    63943,
-    353616,
-    11157,
-    2758,
-    425134
-   ]
-  },
-  {
    "tmdb_id": 1300926,
    "title": "The Angry Birds Movie 3",
    "release_date": "2026-12-23",
@@ -680,7 +680,7 @@
     "Science Fiction"
    ],
    "imdb_id": "tt32557122",
-   "popularity": 50.2493,
+   "popularity": 49.799,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -717,9 +717,9 @@
     893723,
     278154,
     153518,
+    504997,
     400160,
     991494,
-    504997,
     379686,
     413644,
     422803,
@@ -742,8 +742,8 @@
     "Comedy"
    ],
    "imdb_id": "tt38077943",
-   "popularity": 44.5136,
-   "tmdb": 6.466,
+   "popularity": 44.943,
+   "tmdb": 6.459,
    "imdb": null,
    "imdb_votes": null,
    "rt": 69.0,
@@ -780,11 +780,111 @@
     116711,
     170687,
     13179,
-    1280282,
     76492,
+    1280282,
     354279,
     832502,
     442056
+   ]
+  },
+  {
+   "tmdb_id": 1234054,
+   "title": "Rafadan Tayfa: Gordion",
+   "release_date": "2026-12-24",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/rxmeK2viKGiLWachtO6tJ89hP08.jpg",
+   "runtime": null,
+   "genres": [
+    "Animation",
+    "Family"
+   ],
+   "imdb_id": "tt39150157",
+   "popularity": 34.2525,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": null,
+   "original_title": null,
+   "kw": [],
+   "people": [
+    2380939,
+    2491518,
+    2491517,
+    2491516,
+    2491514
+   ],
+   "recs": [
+    1698575,
+    752455,
+    506596,
+    743439,
+    831827,
+    41394,
+    14885,
+    1029119,
+    430162,
+    805411,
+    13682,
+    594328
+   ]
+  },
+  {
+   "tmdb_id": 1381273,
+   "title": "Paper Tiger",
+   "release_date": "2027-01-01",
+   "year": "2027",
+   "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+   "runtime": 115,
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "imdb_id": "tt34385689",
+   "popularity": 31.8332,
+   "tmdb": 7.041,
+   "imdb": 7.0,
+   "imdb_votes": 556,
+   "rt": 87.0,
+   "metacritic": 79.0,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+   "original_title": null,
+   "kw": [
+    242,
+    1157,
+    10291,
+    208289,
+    243959,
+    281237,
+    342521,
+    356268
+   ],
+   "people": [
+    20561,
+    1023139,
+    996701,
+    1245,
+    5267696
+   ],
+   "recs": [
+    507532,
+    47504,
+    190955,
+    31692,
+    19092,
+    9366,
+    1155324,
+    97614,
+    846433,
+    243935,
+    10861,
+    171337
    ]
   },
   {
@@ -800,8 +900,8 @@
     "Fantasy"
    ],
    "imdb_id": "tt0038650",
-   "popularity": 35.1597,
-   "tmdb": 8.3,
+   "popularity": 32.0096,
+   "tmdb": 8.276,
    "imdb": 8.6,
    "imdb_votes": 560963,
    "rt": 94.0,
@@ -842,116 +942,16 @@
    "recs": [
     1559980,
     345938,
-    656968,
-    13188,
     81420,
     305747,
-    12837,
     551863,
+    12837,
+    499338,
     765897,
     339984,
-    103413,
-    46169
-   ]
-  },
-  {
-   "tmdb_id": 1381273,
-   "title": "Paper Tiger",
-   "release_date": "2027-01-01",
-   "year": "2027",
-   "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-   "runtime": 115,
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "imdb_id": "tt34385689",
-   "popularity": 32.5643,
-   "tmdb": 7.064,
-   "imdb": 7.0,
-   "imdb_votes": 556,
-   "rt": 87.0,
-   "metacritic": 79.0,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-   "original_title": null,
-   "kw": [
-    242,
-    1157,
-    10291,
-    208289,
-    243959,
-    281237,
-    342521,
-    356268
-   ],
-   "people": [
-    20561,
-    1023139,
-    996701,
-    1245,
-    5267696
-   ],
-   "recs": [
-    507532,
-    190955,
-    47504,
-    19092,
-    31692,
-    1155324,
-    9366,
-    846433,
-    97614,
-    243935,
-    10861,
-    111
-   ]
-  },
-  {
-   "tmdb_id": 1234054,
-   "title": "Rafadan Tayfa: Gordion",
-   "release_date": "2026-12-24",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/rxmeK2viKGiLWachtO6tJ89hP08.jpg",
-   "runtime": null,
-   "genres": [
-    "Animation",
-    "Family"
-   ],
-   "imdb_id": "tt39150157",
-   "popularity": 33.9514,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": null,
-   "original_title": null,
-   "kw": [],
-   "people": [
-    2380939,
-    2491518,
-    2491517,
-    2491516,
-    2491514
-   ],
-   "recs": [
-    1698575,
-    752455,
-    506596,
-    743439,
-    831827,
-    41394,
-    14885,
-    430162,
-    805411,
-    1029119,
-    13682,
-    823610
+    369059,
+    46169,
+    103413
    ]
   },
   {
@@ -967,7 +967,7 @@
     "Adventure"
    ],
    "imdb_id": "tt28666886",
-   "popularity": 28.0477,
+   "popularity": 26.8428,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -990,16 +990,16 @@
    "recs": [
     993867,
     160139,
-    522016,
     575094,
     404733,
     480853,
     302528,
-    547090,
     25208,
+    40387,
+    547090,
+    878183,
     32080,
-    37198,
-    40387
+    14755
    ]
   },
   {
@@ -1014,8 +1014,8 @@
     "Comedy"
    ],
    "imdb_id": "tt32432428",
-   "popularity": 24.0413,
-   "tmdb": 7.014,
+   "popularity": 22.4353,
+   "tmdb": 7.0,
    "imdb": 6.4,
    "imdb_votes": 5225,
    "rt": 43.0,
@@ -1050,9 +1050,9 @@
     1094974,
     879444,
     13612,
+    217720,
     507244,
-    736074,
-    13509
+    736074
    ]
   },
   {
@@ -1067,7 +1067,7 @@
     "Thriller"
    ],
    "imdb_id": "tt34491649",
-   "popularity": 20.6265,
+   "popularity": 19.3063,
    "tmdb": null,
    "imdb": 6.0,
    "imdb_votes": 2074,
@@ -1098,12 +1098,12 @@
     2447,
     480853,
     467433,
-    520318,
     38557,
+    430446,
+    520318,
     542422,
     113294,
-    2331,
-    423087
+    2331
    ]
   },
   {
@@ -1120,8 +1120,8 @@
     "Mystery"
    ],
    "imdb_id": "tt37281055",
-   "popularity": 18.887,
-   "tmdb": 6.65,
+   "popularity": 18.8618,
+   "tmdb": 6.641,
    "imdb": 6.6,
    "imdb_votes": 25548,
    "rt": 89.0,
@@ -1162,12 +1162,12 @@
     11797,
     539517,
     670428,
-    1481603,
     184345,
     6069,
     6917,
+    1481603,
     765,
-    956920
+    16288
    ]
   },
   {
@@ -1183,8 +1183,8 @@
     "War"
    ],
    "imdb_id": "tt39328391",
-   "popularity": 16.6233,
-   "tmdb": 7.44,
+   "popularity": 17.4773,
+   "tmdb": 7.5,
    "imdb": 6.9,
    "imdb_votes": 36,
    "rt": 95.0,
@@ -1192,7 +1192,7 @@
    "letterboxd": null,
    "letterboxd_url": null,
    "plot": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
-   "original_title": "Les Braves",
+   "original_title": null,
    "kw": [
     2504,
     158718,
@@ -1208,36 +1208,35 @@
     3307000
    ],
    "recs": [
+    64481,
     31623,
     39787,
     14061,
     19601,
-    64481,
     744114,
     284689,
-    339987,
     28089,
     530915,
+    339987,
     433356,
     26652
    ]
   },
   {
-   "tmdb_id": 1504729,
-   "title": "Athimanoharam",
-   "release_date": "2026-12-24",
+   "tmdb_id": 1619638,
+   "title": "Idupu Kayitham",
+   "release_date": "2026-12-10",
    "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
-   "runtime": 180,
+   "poster": "https://image.tmdb.org/t/p/w342/obRjpzvsDQFgYrlOh9H1cpl5RKT.jpg",
+   "runtime": 161,
    "genres": [
-    "Drama",
-    "Thriller",
+    "Romance",
     "Comedy",
-    "Crime",
-    "Action"
+    "Drama",
+    "Family"
    ],
-   "imdb_id": "tt37539458",
-   "popularity": 14.9401,
+   "imdb_id": "tt33059523",
+   "popularity": 18.5792,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -1245,29 +1244,29 @@
    "metacritic": null,
    "letterboxd": null,
    "letterboxd_url": null,
-   "plot": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
-   "original_title": "അതിമനോഹരം",
+   "plot": "Seenu and Srilatha's arranged marriage in a Telangana village blossoms into love, until misunderstandings push them towards an Idupu Kayitham, the divorce paper.",
+   "original_title": "ఇడుపు కాయితం",
    "kw": [],
    "people": [
-    2961903,
-    82732,
-    237624,
-    587719,
-    111669
+    6642484,
+    1751708,
+    5812400,
+    1378575,
+    3747367
    ],
    "recs": [
-    395458,
-    67899,
-    1075519,
-    457962,
-    122930,
-    48129,
-    1659087,
-    41009,
-    34769,
-    1020662,
-    848123,
-    34421
+    22215,
+    826769,
+    39053,
+    30367,
+    24071,
+    42383,
+    446131,
+    21542,
+    47320,
+    13650,
+    633657,
+    17106
    ]
   },
   {
@@ -1284,7 +1283,7 @@
     "Action"
    ],
    "imdb_id": "tt44090225",
-   "popularity": 16.2631,
+   "popularity": 14.3223,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -1317,55 +1316,7 @@
     970347,
     13483,
     1024627,
-    1128546
-   ]
-  },
-  {
-   "tmdb_id": 1452168,
-   "title": "Behemoth!",
-   "release_date": "2026-12-04",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-   "runtime": 127,
-   "genres": [
-    "Music",
-    "Drama"
-   ],
-   "imdb_id": "tt36415529",
-   "popularity": 15.3313,
-   "tmdb": 7.025,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": 79.0,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-   "original_title": null,
-   "kw": [
-    3457,
-    12670
-   ],
-   "people": [
-    19242,
-    1253360,
-    59315,
-    2425998,
-    21200
-   ],
-   "recs": [
-    1450257,
-    528761,
-    515114,
-    109417,
-    352492,
-    10537,
-    121879,
-    844547,
-    41823,
-    461191,
-    402529,
-    504608
+    13252
    ]
   },
   {
@@ -1381,8 +1332,8 @@
     "Thriller"
    ],
    "imdb_id": "tt37118301",
-   "popularity": 15.4679,
-   "tmdb": 7.365,
+   "popularity": 17.6661,
+   "tmdb": 7.382,
    "imdb": 7.6,
    "imdb_votes": 55,
    "rt": 96.0,
@@ -1414,22 +1365,180 @@
     68519,
     1257335,
     2478642,
-    1945204,
-    1119847
+    6776141,
+    2419493
    ],
    "recs": [
-    4999,
+    4520,
     269714,
+    4999,
     17961,
     900409,
     35006,
     915935,
     2207,
-    10863,
     925943,
-    32080,
-    2502,
-    20003
+    492613,
+    10863,
+    14979
+   ]
+  },
+  {
+   "tmdb_id": 1452168,
+   "title": "Behemoth!",
+   "release_date": "2026-12-04",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+   "runtime": 127,
+   "genres": [
+    "Music",
+    "Drama"
+   ],
+   "imdb_id": "tt36415529",
+   "popularity": 14.5427,
+   "tmdb": 7.075,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": 79.0,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+   "original_title": null,
+   "kw": [
+    3457,
+    12670
+   ],
+   "people": [
+    19242,
+    1253360,
+    59315,
+    2425998,
+    21200
+   ],
+   "recs": [
+    1450257,
+    528761,
+    109417,
+    515114,
+    352492,
+    10537,
+    41823,
+    844547,
+    121879,
+    461191,
+    402529,
+    504608
+   ]
+  },
+  {
+   "tmdb_id": 1284046,
+   "title": "Onslaught",
+   "release_date": "2026-12-11",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg",
+   "runtime": 92,
+   "genres": [
+    "Action",
+    "Horror",
+    "Thriller"
+   ],
+   "imdb_id": "tt32268691",
+   "popularity": 14.9414,
+   "tmdb": 5.8,
+   "imdb": 5.4,
+   "imdb_votes": 8602,
+   "rt": 59.0,
+   "metacritic": 57.0,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
+   "original_title": null,
+   "kw": [
+    10292,
+    10714,
+    10834,
+    11729,
+    12339,
+    13065,
+    50009,
+    162365,
+    181635,
+    239886,
+    240236,
+    269503,
+    279028,
+    332598,
+    336497
+   ],
+   "people": [
+    98631,
+    1371297,
+    221018,
+    132857,
+    7672
+   ],
+   "recs": [
+    514847,
+    1029281,
+    287084,
+    1410082,
+    543917,
+    316727,
+    602223,
+    324670,
+    290729,
+    285923,
+    53459,
+    347548
+   ]
+  },
+  {
+   "tmdb_id": 1504729,
+   "title": "Athimanoharam",
+   "release_date": "2026-12-24",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
+   "runtime": 180,
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Comedy",
+    "Crime",
+    "Action"
+   ],
+   "imdb_id": "tt37539458",
+   "popularity": 14.758,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
+   "original_title": "അതിമനോഹരം",
+   "kw": [],
+   "people": [
+    2961903,
+    82732,
+    237624,
+    587719,
+    111669
+   ],
+   "recs": [
+    67899,
+    395458,
+    1075519,
+    457962,
+    122930,
+    48129,
+    1659087,
+    41009,
+    34769,
+    1020662,
+    848123,
+    34421
    ]
   },
   {
@@ -1443,8 +1552,8 @@
     "Drama"
    ],
    "imdb_id": "tt36107185",
-   "popularity": 13.5608,
-   "tmdb": 7.1,
+   "popularity": 14.4675,
+   "tmdb": 7.189,
    "imdb": 6.3,
    "imdb_votes": 26,
    "rt": 93.0,
@@ -1487,75 +1596,13 @@
     408299,
     374465,
     901563,
-    804095,
-    1277872,
     26280,
+    804095,
     80219,
-    1233655,
     44164,
-    187541
-   ]
-  },
-  {
-   "tmdb_id": 1284046,
-   "title": "Onslaught",
-   "release_date": "2026-12-11",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg",
-   "runtime": 92,
-   "genres": [
-    "Action",
-    "Horror",
-    "Thriller"
-   ],
-   "imdb_id": "tt32268691",
-   "popularity": 12.5622,
-   "tmdb": 5.842,
-   "imdb": 5.4,
-   "imdb_votes": 8602,
-   "rt": 59.0,
-   "metacritic": 57.0,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
-   "original_title": null,
-   "kw": [
-    10292,
-    10714,
-    10834,
-    11729,
-    12339,
-    13065,
-    50009,
-    162365,
-    181635,
-    239886,
-    240236,
-    269503,
-    279028,
-    332598,
-    336497
-   ],
-   "people": [
-    98631,
-    1371297,
-    221018,
-    132857,
-    7672
-   ],
-   "recs": [
-    514847,
-    1029281,
-    287084,
-    1410082,
-    316727,
-    543917,
-    602223,
-    290729,
-    324670,
-    285923,
-    53459,
-    347548
+    187541,
+    190853,
+    78363
    ]
   },
   {
@@ -1572,7 +1619,7 @@
     "Action"
    ],
    "imdb_id": "tt39139918",
-   "popularity": 12.7268,
+   "popularity": 12.4611,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -1593,63 +1640,16 @@
    "recs": [
     11244,
     453405,
+    71016,
     531306,
-    27590,
     181812,
-    11561,
+    27590,
     657644,
+    11561,
+    25132,
     17445,
     413658,
-    13455,
-    284054,
-    75612
-   ]
-  },
-  {
-   "tmdb_id": 1619638,
-   "title": "Idupu Kayitham",
-   "release_date": "2026-12-10",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/obRjpzvsDQFgYrlOh9H1cpl5RKT.jpg",
-   "runtime": 161,
-   "genres": [
-    "Romance",
-    "Comedy",
-    "Drama",
-    "Family"
-   ],
-   "imdb_id": "tt33059523",
-   "popularity": 16.5134,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Seenu and Srilatha's arranged marriage in a Telangana village blossoms into love, until misunderstandings push them towards an Idupu Kayitham, the divorce paper.",
-   "original_title": "ఇడుపు కాయితం",
-   "kw": [],
-   "people": [
-    6642484,
-    1751708,
-    5812400,
-    1378575,
-    3747367
-   ],
-   "recs": [
-    826769,
-    39053,
-    633657,
-    30367,
-    24071,
-    42383,
-    446131,
-    47320,
-    21542,
-    13650,
-    17106,
-    17956
+    13455
    ]
   },
   {
@@ -1663,7 +1663,7 @@
     "Drama"
    ],
    "imdb_id": "tt38840418",
-   "popularity": 9.5584,
+   "popularity": 9.0803,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -1684,16 +1684,16 @@
    "recs": [
     14882,
     413452,
-    430446,
     70706,
     364223,
     54890,
+    35030,
     1292415,
     41240,
     706260,
-    214096,
+    217919,
     1636891,
-    35030
+    15568
    ]
   },
   {
@@ -1709,7 +1709,7 @@
     "Drama"
    ],
    "imdb_id": "tt27124947",
-   "popularity": 7.3063,
+   "popularity": 7.2422,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -1740,58 +1740,12 @@
     47525,
     745376,
     14834,
+    16659,
     550231,
     955740,
-    16659,
+    40724,
     665894,
-    1100099,
     426203
-   ]
-  },
-  {
-   "tmdb_id": 1213227,
-   "title": "Train",
-   "release_date": "2026-12-04",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
-   "runtime": 147,
-   "genres": [
-    "Action",
-    "Thriller",
-    "Mystery"
-   ],
-   "imdb_id": "tt27192640",
-   "popularity": 6.1399,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "A grieving man is pulled into a deadly murder investigation aboard a speeding express train.",
-   "original_title": "ட்ரெயின்",
-   "kw": [],
-   "people": [
-    560039,
-    1123766,
-    130111,
-    85883,
-    584885
-   ],
-   "recs": [
-    809314,
-    860623,
-    1156255,
-    399035,
-    999205,
-    1000475,
-    1118224,
-    33195,
-    4959,
-    572751,
-    1172009,
-    831946
    ]
   },
   {
@@ -1807,7 +1761,7 @@
     "Thriller"
    ],
    "imdb_id": "tt34378250",
-   "popularity": 6.3326,
+   "popularity": 6.6495,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -1840,17 +1794,63 @@
    ],
    "recs": [
     880841,
+    306947,
     41505,
     808396,
     782936,
+    13549,
     74725,
     493922,
     430231,
-    1104771,
     423108,
     474764,
-    619730,
-    225285
+    619730
+   ]
+  },
+  {
+   "tmdb_id": 1213227,
+   "title": "Train",
+   "release_date": "2026-12-04",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
+   "runtime": 147,
+   "genres": [
+    "Action",
+    "Thriller",
+    "Mystery"
+   ],
+   "imdb_id": "tt27192640",
+   "popularity": 5.7462,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "A grieving man is pulled into a deadly murder investigation aboard a speeding express train.",
+   "original_title": "ட்ரெயின்",
+   "kw": [],
+   "people": [
+    560039,
+    1123766,
+    130111,
+    85883,
+    584885
+   ],
+   "recs": [
+    809314,
+    860623,
+    399035,
+    1156255,
+    999205,
+    1118224,
+    1000475,
+    33195,
+    4959,
+    1172009,
+    572751,
+    831946
    ]
   },
   {
@@ -1864,7 +1864,7 @@
     "Drama"
    ],
    "imdb_id": null,
-   "popularity": 5.9841,
+   "popularity": 5.2713,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -1884,17 +1884,17 @@
    ],
    "recs": [
     20857,
-    283698,
     127373,
+    176124,
+    283698,
     928270,
     333367,
     159389,
     940139,
-    184341,
-    176124,
-    57784,
     38557,
-    524
+    57784,
+    35030,
+    184341
    ]
   },
   {
@@ -1909,7 +1909,7 @@
     "Comedy"
    ],
    "imdb_id": "tt42480032",
-   "popularity": 5.5646,
+   "popularity": 5.5183,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -1931,65 +1931,18 @@
     1064131
    ],
    "recs": [
+    19064,
+    362105,
     993867,
     9374,
-    362105,
     3053,
     21151,
     9599,
     1217585,
-    26509,
     12110,
     119738,
     11891,
     864959
-   ]
-  },
-  {
-   "tmdb_id": 1317512,
-   "title": "The World of Love",
-   "release_date": "2026-11-27",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/hj4tYEEPv9poXRz6sY5xoiS8Fwu.jpg",
-   "runtime": 119,
-   "genres": [
-    "Drama",
-    "Comedy"
-   ],
-   "imdb_id": "tt37661885",
-   "popularity": 5.1693,
-   "tmdb": 7.6,
-   "imdb": 7.5,
-   "imdb_votes": 1000,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Jooin, a 17-year-old student confused by love, unleashes chaos with some words spoken in a moment of anger. Anonymous notes questioning her actions begin to arrive, altering her quiet life.",
-   "original_title": "세계의 주인",
-   "kw": [
-    6270
-   ],
-   "people": [
-    1583324,
-    5188884,
-    2158882,
-    5581948,
-    2956508
-   ],
-   "recs": [
-    43609,
-    300686,
-    52663,
-    113294,
-    27590,
-    119738,
-    77117,
-    41496,
-    583689,
-    356298,
-    49283,
-    646453
    ]
   },
   {
@@ -2005,7 +1958,7 @@
     "Romance"
    ],
    "imdb_id": "tt27672817",
-   "popularity": 5.2034,
+   "popularity": 4.7316,
    "tmdb": 7.4,
    "imdb": 6.0,
    "imdb_votes": 24,
@@ -2048,15 +2001,108 @@
     17483,
     14859,
     440596,
+    90369,
     115290,
-    47760,
     8291,
     1059073,
     568467,
     1317672,
     426238,
-    741011,
-    26333
+    26333,
+    741011
+   ]
+  },
+  {
+   "tmdb_id": 1317512,
+   "title": "The World of Love",
+   "release_date": "2026-11-27",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/hj4tYEEPv9poXRz6sY5xoiS8Fwu.jpg",
+   "runtime": 119,
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "imdb_id": "tt37661885",
+   "popularity": 5.4213,
+   "tmdb": 7.6,
+   "imdb": 7.5,
+   "imdb_votes": 1000,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Jooin, a 17-year-old student confused by love, unleashes chaos with some words spoken in a moment of anger. Anonymous notes questioning her actions begin to arrive, altering her quiet life.",
+   "original_title": "세계의 주인",
+   "kw": [
+    6270
+   ],
+   "people": [
+    1583324,
+    5188884,
+    2158882,
+    5581948,
+    2956508
+   ],
+   "recs": [
+    28059,
+    43609,
+    300686,
+    52663,
+    113294,
+    119738,
+    27590,
+    49283,
+    356298,
+    583689,
+    422619,
+    646453
+   ]
+  },
+  {
+   "tmdb_id": 1510775,
+   "title": "Gunmaaster G9",
+   "release_date": "2026-11-27",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/pmJorxOA59nc6u5xiPhQm9QZOPs.jpg",
+   "runtime": 142,
+   "genres": [
+    "Action",
+    "Romance",
+    "Thriller"
+   ],
+   "imdb_id": "tt37539573",
+   "popularity": 3.9604,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "A man in love takes extreme measures to be with the woman he desires, facing off against a dangerous adversary.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    1424261,
+    85969,
+    87358,
+    1756890,
+    1461359
+   ],
+   "recs": [
+    256474,
+    1036561,
+    14172,
+    180894,
+    1160018,
+    319,
+    13054,
+    9495,
+    250388,
+    13460,
+    19384,
+    33055
    ]
   },
   {
@@ -2071,7 +2117,7 @@
     "History"
    ],
    "imdb_id": "tt43682722",
-   "popularity": 4.3689,
+   "popularity": 4.3557,
    "tmdb": 5.976,
    "imdb": null,
    "imdb_votes": null,
@@ -2101,63 +2147,18 @@
     6030455
    ],
    "recs": [
+    24458,
     1461714,
+    209799,
     1400780,
     21710,
+    69480,
     1022256,
     565276,
-    69480,
-    428501,
+    412924,
     12228,
-    1482168,
     508003,
-    1723460,
-    1516391
-   ]
-  },
-  {
-   "tmdb_id": 1713050,
-   "title": "Alias Rukmini",
-   "release_date": "2026-12-03",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/sbm8Rcs9ba0jVO7eAB0efNq6qMi.jpg",
-   "runtime": 140,
-   "genres": [
-    "Romance",
-    "Drama"
-   ],
-   "imdb_id": "tt43731538",
-   "popularity": 3.7939,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true author behind the provocative novels.",
-   "original_title": "అలియాస్ రుక్మిణీ",
-   "kw": [],
-   "people": [
-    5886861,
-    1001828,
-    6025447,
-    146148,
-    215912
-   ],
-   "recs": [
-    550231,
-    29946,
-    571610,
-    31179,
-    31626,
-    56981,
-    686142,
-    126934,
-    85926,
-    44399,
-    176590,
-    361475
+    1482168
    ]
   },
   {
@@ -2173,8 +2174,8 @@
     "Mystery"
    ],
    "imdb_id": "tt15284556",
-   "popularity": 4.0031,
-   "tmdb": 6.3,
+   "popularity": 4.246,
+   "tmdb": 6.31,
    "imdb": 6.0,
    "imdb_votes": 2019,
    "rt": null,
@@ -2199,18 +2200,66 @@
     150396
    ],
    "recs": [
-    772973,
     33195,
-    1104771,
+    51245,
     1381027,
     72432,
+    772973,
     1339206,
+    29143,
     799546,
     1081208,
     777620,
-    29143,
-    880841,
-    395458
+    395458,
+    880841
+   ]
+  },
+  {
+   "tmdb_id": 1713050,
+   "title": "Alias Rukmini",
+   "release_date": "2026-12-03",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/eFTRw95lgDGbf5nUvcCUamXhkRI.jpg",
+   "runtime": 140,
+   "genres": [
+    "Romance",
+    "Drama"
+   ],
+   "imdb_id": "tt43731538",
+   "popularity": 5.5511,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true author behind the provocative novels.",
+   "original_title": "అలియాస్ రుక్మిణీ",
+   "kw": [
+    391804,
+    391805
+   ],
+   "people": [
+    5886861,
+    1001828,
+    6025447,
+    146148,
+    215912
+   ],
+   "recs": [
+    550231,
+    686142,
+    31626,
+    17186,
+    810223,
+    31179,
+    27563,
+    82520,
+    176590,
+    16659,
+    56981,
+    361475
    ]
   },
   {
@@ -2226,7 +2275,7 @@
     "Romance"
    ],
    "imdb_id": "tt36592916",
-   "popularity": 3.7192,
+   "popularity": 3.2748,
    "tmdb": null,
    "imdb": 6.7,
    "imdb_votes": 515,
@@ -2258,7 +2307,6 @@
     13285,
     436120,
     12429,
-    594188,
     10144,
     447277,
     16119,
@@ -2266,7 +2314,8 @@
     30575,
     573683,
     10882,
-    51532
+    18198,
+    16962
    ]
   },
   {
@@ -2280,7 +2329,7 @@
     "Music"
    ],
    "imdb_id": "tt51436666",
-   "popularity": 3.5159,
+   "popularity": 3.6552,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -2310,121 +2359,15 @@
     1365141,
     7944,
     1562010,
-    290382,
     614934,
+    290382,
     6478,
+    832199,
     28236,
     132,
-    832199,
     11663,
     537116,
-    9684
-   ]
-  },
-  {
-   "tmdb_id": 1510775,
-   "title": "Gunmaaster G9",
-   "release_date": "2026-11-27",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/pmJorxOA59nc6u5xiPhQm9QZOPs.jpg",
-   "runtime": 142,
-   "genres": [
-    "Action",
-    "Romance",
-    "Thriller"
-   ],
-   "imdb_id": "tt37539573",
-   "popularity": 4.5031,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "A man in love takes extreme measures to be with the woman he desires, facing off against a dangerous adversary.",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    1424261,
-    85969,
-    87358,
-    1756890,
-    1461359
-   ],
-   "recs": [
-    256474,
-    1036561,
-    14172,
-    180894,
-    319,
-    13054,
-    250388,
-    9495,
-    128876,
-    13460,
-    19384,
-    290729
-   ]
-  },
-  {
-   "tmdb_id": 1455247,
-   "title": "I See Buildings Fall Like Lightning",
-   "release_date": "2026-12-04",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/jBPmzJX3Q2KMpwD4wUdBij0dDow.jpg",
-   "runtime": 109,
-   "genres": [
-    "Drama"
-   ],
-   "imdb_id": "tt38991615",
-   "popularity": 3.0763,
-   "tmdb": null,
-   "imdb": 6.6,
-   "imdb_votes": 17,
-   "rt": 93.0,
-   "metacritic": 77.0,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Childhood friends Patrick, Shiv, Rian, Oli, and Conor played together, skipped school together, and dreamt of the lives they would have one day. Now they’re thirty, and the future they imagined is slipping quietly out of reach.",
-   "original_title": null,
-   "kw": [
-    2231,
-    6054,
-    1157,
-    818,
-    592,
-    6093,
-    11935,
-    160078,
-    160246,
-    163082,
-    187056,
-    210434,
-    239797,
-    278660,
-    281237
-   ],
-   "people": [
-    229604,
-    1727213,
-    1969732,
-    1081875,
-    1829245
-   ],
-   "recs": [
-    1458099,
-    451915,
-    1126336,
-    371462,
-    1429,
-    46691,
-    364223,
-    307946,
-    70706,
-    627,
-    522039,
-    27033
+    127370
    ]
   },
   {
@@ -2440,8 +2383,8 @@
     "Drama"
    ],
    "imdb_id": "tt36456563",
-   "popularity": 3.3507,
-   "tmdb": 6.167,
+   "popularity": 3.5063,
+   "tmdb": 6.2,
    "imdb": 6.2,
    "imdb_votes": 2242,
    "rt": null,
@@ -2485,12 +2428,12 @@
     848439,
     11387,
     975511,
-    314095,
+    70925,
     522925,
     9361,
     39382,
     551271,
-    70925,
+    29967,
     197
    ]
   },
@@ -2506,7 +2449,7 @@
     "History"
    ],
    "imdb_id": "tt21151342",
-   "popularity": 3.4342,
+   "popularity": 3.4933,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -2539,8 +2482,8 @@
     6478,
     13537,
     753336,
-    649394,
-    457232
+    1144932,
+    206284
    ]
   },
   {
@@ -2556,7 +2499,7 @@
     "Thriller"
    ],
    "imdb_id": "tt37454145",
-   "popularity": 3.0106,
+   "popularity": 3.2873,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -2575,18 +2518,181 @@
     585397
    ],
    "recs": [
-    522016,
-    404733,
-    46041,
-    854467,
-    900409,
-    423087,
-    1128547,
-    690957,
-    302528,
-    1123,
-    25208,
-    1023915
+    683342,
+    848123,
+    1387382,
+    595743,
+    721452,
+    48129,
+    970347,
+    1217379,
+    1020662,
+    1024627,
+    808023,
+    461053
+   ]
+  },
+  {
+   "tmdb_id": 1528721,
+   "title": "Castration Movie ⅗: Year of the Hyaena",
+   "release_date": "2026-12-06",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/eK37SoEOj1P2RRSBifoHPueUcuh.jpg",
+   "runtime": 311,
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "imdb_id": "tt37922558",
+   "popularity": 2.7844,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Michaela tries to be a good person.",
+   "original_title": null,
+   "kw": [
+    9706,
+    158718,
+    160223,
+    187056,
+    190178,
+    193576,
+    234700,
+    281237,
+    287803,
+    290527
+   ],
+   "people": [
+    3035298,
+    3035298,
+    4396614,
+    2979526,
+    3341198
+   ],
+   "recs": [
+    253406,
+    986175,
+    49007,
+    506554,
+    152795,
+    976720,
+    28059,
+    32075,
+    790416,
+    583689,
+    831395,
+    13817
+   ]
+  },
+  {
+   "tmdb_id": 1596276,
+   "title": "To Hold a Mountain",
+   "release_date": "2026-11-20",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg",
+   "runtime": 105,
+   "genres": [
+    "Documentary",
+    "Family"
+   ],
+   "imdb_id": "tt39150043",
+   "popularity": 2.8163,
+   "tmdb": null,
+   "imdb": 7.7,
+   "imdb_votes": 26,
+   "rt": 95.0,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "In the remote highlands of Montenegro, a shepherd mother and daughter proudly defend their ancestral mountain from the threat of becoming a NATO military training ground, stirring memories of the violence that shattered their family.",
+   "original_title": "Planina",
+   "kw": [
+    206125,
+    331407
+   ],
+   "people": [
+    2038401,
+    3471157,
+    5902989,
+    5902990
+   ],
+   "recs": [
+    173210,
+    159138,
+    21925,
+    21736,
+    454291,
+    665135,
+    24977,
+    75720,
+    42314,
+    450945,
+    23044,
+    16971
+   ]
+  },
+  {
+   "tmdb_id": 1455247,
+   "title": "I See Buildings Fall Like Lightning",
+   "release_date": "2026-12-04",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/jBPmzJX3Q2KMpwD4wUdBij0dDow.jpg",
+   "runtime": 109,
+   "genres": [
+    "Drama"
+   ],
+   "imdb_id": "tt38991615",
+   "popularity": 2.5279,
+   "tmdb": null,
+   "imdb": 6.6,
+   "imdb_votes": 17,
+   "rt": 93.0,
+   "metacritic": 77.0,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Childhood friends Patrick, Shiv, Rian, Oli, and Conor played together, skipped school together, and dreamt of the lives they would have one day. Now they’re thirty, and the future they imagined is slipping quietly out of reach.",
+   "original_title": null,
+   "kw": [
+    2231,
+    6054,
+    1157,
+    818,
+    592,
+    6093,
+    11935,
+    160078,
+    160246,
+    163082,
+    187056,
+    210434,
+    239797,
+    278660,
+    281237
+   ],
+   "people": [
+    229604,
+    1727213,
+    1969732,
+    1081875,
+    1829245
+   ],
+   "recs": [
+    72842,
+    25062,
+    1020006,
+    42222,
+    75170,
+    374461,
+    16727,
+    541524,
+    227156,
+    113294,
+    333367,
+    127373
    ]
   },
   {
@@ -2600,7 +2706,7 @@
     "Drama"
    ],
    "imdb_id": "tt36867663",
-   "popularity": 2.5015,
+   "popularity": 2.67,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -2623,110 +2729,63 @@
    "recs": [
     13074,
     113294,
-    572404,
     333367,
     127373,
-    24747,
+    572404,
     18684,
-    159389,
-    59110,
+    544415,
     69557,
-    1233655,
-    544415
+    159389,
+    339145,
+    19819,
+    430446
    ]
   },
   {
-   "tmdb_id": 1483678,
-   "title": "The Royal Ballet: The Nutcracker",
-   "release_date": "2025-12-10",
-   "year": "2025",
-   "poster": "https://image.tmdb.org/t/p/w342/8SYAdJ22pwyn7JRlTp53OqqIW2b.jpg",
-   "runtime": 125,
-   "genres": [
-    "Music",
-    "Family",
-    "Fantasy",
-    "Adventure"
-   ],
-   "imdb_id": null,
-   "popularity": 2.2609,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "The magician Herr Drosselmeyer is on a quest to save his nephew. Hans-Peter has been transformed into a Nutcracker doll by the wicked Queen of the Mice; the only way to break the spell is for the Nutcracker to defeat the Mouse King and find a girl to love and care for him. A flicker of hope comes to Drosselmeyer in the form of the young Clara, whom Drosselmeyer meets at the Stahlbaum’s Christmas party. With a swish of Drosselmeyer’s cape and a little bit of magic, a cosy festive gathering turns into a marvellous adventure.",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    1624979,
-    2533689,
-    1897738,
-    4852345,
-    3458229
-   ],
-   "recs": [
-    56931,
-    73191,
-    16119,
-    1140521,
-    610445,
-    12092,
-    26700,
-    25132,
-    624620,
-    14128,
-    59981,
-    417320
-   ]
-  },
-  {
-   "tmdb_id": 1596276,
-   "title": "To Hold a Mountain",
-   "release_date": "2026-11-20",
+   "tmdb_id": 1351951,
+   "title": "Maverick: The Epic Adventures of David Lean",
+   "release_date": "2026-12-04",
    "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg",
-   "runtime": 105,
+   "poster": "https://image.tmdb.org/t/p/w342/7TPQU077reWUWm8db8wUGnjLl6H.jpg",
+   "runtime": 104,
    "genres": [
-    "Documentary",
-    "Family"
+    "Documentary"
    ],
-   "imdb_id": "tt39150043",
-   "popularity": 2.5516,
+   "imdb_id": "tt35675151",
+   "popularity": 2.3821,
    "tmdb": null,
-   "imdb": 7.7,
-   "imdb_votes": 26,
-   "rt": 95.0,
+   "imdb": 6.8,
+   "imdb_votes": 8,
+   "rt": 100.0,
    "metacritic": null,
    "letterboxd": null,
    "letterboxd_url": null,
-   "plot": "In the remote highlands of Montenegro, a shepherd mother and daughter proudly defend their ancestral mountain from the threat of becoming a NATO military training ground, stirring memories of the violence that shattered their family.",
-   "original_title": "Planina",
+   "plot": "Profiles the double Oscar winner, who helmed some of the most well-respected movies of all time, via never-before-seen archive and contributions from leading film directors. Haunted by the shadow of his dismissive father and his puritan upbringing, Lean was married six times, and he created layered and complex narratives in his work while struggling to find connection and meaning in his personal life.",
+   "original_title": null,
    "kw": [
-    206125,
-    331407
+    33490,
+    321490
    ],
    "people": [
-    2038401,
-    3471157,
-    5902989,
-    5902990
+    21677,
+    12238,
+    11181,
+    112,
+    488
    ],
    "recs": [
-    454291,
-    21736,
-    21925,
-    24977,
-    665135,
-    173205,
-    42314,
-    16971,
-    159138,
-    376530,
-    450945,
-    75720
+    193645,
+    1400780,
+    1723460,
+    173210,
+    94623,
+    961722,
+    588199,
+    130824,
+    20565,
+    240629,
+    869250,
+    53367
    ]
   },
   {
@@ -2742,7 +2801,7 @@
     "Romance"
    ],
    "imdb_id": "tt43743835",
-   "popularity": 2.3444,
+   "popularity": 2.1082,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -2779,25 +2838,27 @@
     696,
     42634,
     1029955,
-    17106,
     15104,
-    111969,
-    1294203
+    17106,
+    116014,
+    111969
    ]
   },
   {
-   "tmdb_id": 1528721,
-   "title": "Castration Movie ⅗: Year of the Hyaena",
-   "release_date": "2026-12-06",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/eK37SoEOj1P2RRSBifoHPueUcuh.jpg",
-   "runtime": 311,
+   "tmdb_id": 1483678,
+   "title": "The Royal Ballet: The Nutcracker",
+   "release_date": "2025-12-10",
+   "year": "2025",
+   "poster": "https://image.tmdb.org/t/p/w342/8SYAdJ22pwyn7JRlTp53OqqIW2b.jpg",
+   "runtime": 125,
    "genres": [
-    "Comedy",
-    "Drama"
+    "Music",
+    "Family",
+    "Fantasy",
+    "Adventure"
    ],
-   "imdb_id": "tt37922558",
-   "popularity": 2.5864,
+   "imdb_id": null,
+   "popularity": 2.3345,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -2805,87 +2866,77 @@
    "metacritic": null,
    "letterboxd": null,
    "letterboxd_url": null,
-   "plot": "Michaela tries to be a good person.",
+   "plot": "The magician Herr Drosselmeyer is on a quest to save his nephew. Hans-Peter has been transformed into a Nutcracker doll by the wicked Queen of the Mice; the only way to break the spell is for the Nutcracker to defeat the Mouse King and find a girl to love and care for him. A flicker of hope comes to Drosselmeyer in the form of the young Clara, whom Drosselmeyer meets at the Stahlbaum’s Christmas party. With a swish of Drosselmeyer’s cape and a little bit of magic, a cosy festive gathering turns into a marvellous adventure.",
    "original_title": null,
-   "kw": [
-    9706,
-    158718,
-    160223,
-    187056,
-    190178,
-    193576,
-    234700,
-    281237,
-    287803,
-    290527
-   ],
+   "kw": [],
    "people": [
-    3035298,
-    3035298,
-    4396614,
-    2979526,
-    3341198
+    1624979,
+    2533689,
+    1897738,
+    4852345,
+    3458229
    ],
    "recs": [
-    986175,
-    253406,
-    49007,
-    152795,
-    506554,
-    976720,
-    28059,
-    32075,
-    13817,
-    583689,
-    831395,
-    790416
+    56931,
+    73191,
+    16119,
+    26700,
+    1140521,
+    12092,
+    610445,
+    25132,
+    624620,
+    14128,
+    59981,
+    417320
    ]
   },
   {
-   "tmdb_id": 1351951,
-   "title": "Maverick: The Epic Adventures of David Lean",
-   "release_date": "2026-12-04",
+   "tmdb_id": 1754568,
+   "title": "Uncle Filmi",
+   "release_date": "2026-11-28",
    "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/7TPQU077reWUWm8db8wUGnjLl6H.jpg",
-   "runtime": 104,
+   "poster": "https://image.tmdb.org/t/p/w342/onT2QRSWpHTq8a6tNr5zWl92k6x.jpg",
+   "runtime": 14,
    "genres": [
+    "Animation",
     "Documentary"
    ],
-   "imdb_id": "tt35675151",
-   "popularity": 2.3837,
+   "imdb_id": "tt44686912",
+   "popularity": 2.1258,
    "tmdb": null,
-   "imdb": 6.8,
-   "imdb_votes": 8,
-   "rt": 100.0,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
    "metacritic": null,
    "letterboxd": null,
    "letterboxd_url": null,
-   "plot": "Profiles the double Oscar winner, who helmed some of the most well-respected movies of all time, via never-before-seen archive and contributions from leading film directors. Haunted by the shadow of his dismissive father and his puritan upbringing, Lean was married six times, and he created layered and complex narratives in his work while struggling to find connection and meaning in his personal life.",
+   "plot": "A lively family gathering for full-body hair removal is stormed by Islamic revolutionary guards. They are looking for VHS tapes of banned Hollywood movies.",
    "original_title": null,
    "kw": [
-    33490,
-    321490
+    2449,
+    4434,
+    11616,
+    18009,
+    212915,
+    298891
    ],
    "people": [
-    21677,
-    12238,
-    11181,
-    112,
-    488
+    3191287
    ],
    "recs": [
-    193645,
-    1400780,
-    1723460,
-    94623,
-    130824,
-    961722,
-    588199,
-    20565,
-    869250,
-    1246596,
     240629,
-    191720
+    13364,
+    193645,
+    11420,
+    1715492,
+    411019,
+    84309,
+    1096228,
+    913868,
+    477331,
+    869250,
+    26594
    ]
   },
   {
@@ -2901,7 +2952,7 @@
     "Thriller"
    ],
    "imdb_id": null,
-   "popularity": 2.0336,
+   "popularity": 2.1376,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -2934,57 +2985,11 @@
     1198654,
     27590,
     11562,
-    184724,
     1128546,
     395458,
-    489930,
-    1128547
-   ]
-  },
-  {
-   "tmdb_id": 1663823,
-   "title": "Two Christmases, One Lesya",
-   "release_date": "2027-01-01",
-   "year": "2027",
-   "poster": "https://image.tmdb.org/t/p/w342/biYlrMyE7AzzTW8Q5fjhiyfZ7sy.jpg",
-   "runtime": 95,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Fantasy"
-   ],
-   "imdb_id": null,
-   "popularity": 1.8789,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "As Christmas approaches, Lesya, a conveniance store clerk from Bila Cerkva, grows more and more frustrated as debts begin to swamp her and her parents once again start with a daily dosage of bickering. However, as the holiday season approaches, she gains the abbility to travel between parallel worlds in her sleep. Whilst in our reality she might be a nobody, on the other side she's a glamorous and wealthy TV star. Clock is ticking and Lesya must decide wheater she's going to stay in our world or leave it for the glamour of the other side.",
-   "original_title": "Два Різдва, Одна Леся",
-   "kw": [],
-   "people": [
-    2189901,
-    3055031,
-    4470093,
-    2909971,
-    1223358
-   ],
-   "recs": [
-    785457,
-    1116488,
-    621870,
-    33821,
-    668461,
-    15909,
-    423949,
-    1259365,
-    41496,
-    20378,
-    560044,
-    253343
+    184724,
+    95755,
+    16759
    ]
   },
   {
@@ -2999,7 +3004,7 @@
     "Drama"
    ],
    "imdb_id": "tt41475665",
-   "popularity": 1.9393,
+   "popularity": 2.228,
    "tmdb": null,
    "imdb": 2.0,
    "imdb_votes": 55,
@@ -3023,30 +3028,31 @@
     14834,
     665894,
     426203,
-    745376,
     31005,
+    1522377,
+    745376,
     364733,
-    29946,
     550231,
     658854,
+    29946,
     1241921,
-    51384,
-    30072
+    51384
    ]
   },
   {
-   "tmdb_id": 1753884,
-   "title": "The Four: No One Fights Alone",
-   "release_date": "2026-12-02",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/wrbg0vWOZNuGT1E6PLSdzFkHlte.jpg",
-   "runtime": 135,
+   "tmdb_id": 1663823,
+   "title": "Two Christmases, One Lesya",
+   "release_date": "2027-01-01",
+   "year": "2027",
+   "poster": "https://image.tmdb.org/t/p/w342/biYlrMyE7AzzTW8Q5fjhiyfZ7sy.jpg",
+   "runtime": 95,
    "genres": [
+    "Comedy",
     "Drama",
-    "Thriller"
+    "Fantasy"
    ],
    "imdb_id": null,
-   "popularity": 1.5925,
+   "popularity": 2.1783,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -3054,77 +3060,29 @@
    "metacritic": null,
    "letterboxd": null,
    "letterboxd_url": null,
-   "plot": "Shifting from her usual comedic angles to an emotionally charged, character-driven drama, the narrative revolves around Esosa and three fiercely loyal women. When a high-stakes crisis threatens the future of a young man they collectively love, their courage, faith, and mutual bonds are pushed to unimaginable limits.",
-   "original_title": null,
+   "plot": "As Christmas approaches, Lesya, a conveniance store clerk from Bila Cerkva, grows more and more frustrated as debts begin to swamp her and her parents once again start with a daily dosage of bickering. However, as the holiday season approaches, she gains the abbility to travel between parallel worlds in her sleep. Whilst in our reality she might be a nobody, on the other side she's a glamorous and wealthy TV star. Clock is ticking and Lesya must decide wheater she's going to stay in our world or leave it for the glamour of the other side.",
+   "original_title": "Два Різдва, Одна Леся",
    "kw": [],
    "people": [
-    1177552,
-    1177552,
-    1804991,
-    5134077,
-    5742060
+    2189901,
+    3055031,
+    4470093,
+    2909971,
+    1223358
    ],
    "recs": [
-    1472951,
-    785522,
-    591629,
-    422619,
-    283698,
-    1128547,
-    10056,
-    940139,
-    985617,
-    44098,
-    17131,
-    333658
-   ]
-  },
-  {
-   "tmdb_id": 1754568,
-   "title": "Uncle Filmi",
-   "release_date": "2026-11-28",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/onT2QRSWpHTq8a6tNr5zWl92k6x.jpg",
-   "runtime": 14,
-   "genres": [
-    "Animation",
-    "Documentary"
-   ],
-   "imdb_id": "tt44686912",
-   "popularity": 2.1119,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "A lively family gathering for full-body hair removal is stormed by Islamic revolutionary guards. They are looking for VHS tapes of banned Hollywood movies.",
-   "original_title": null,
-   "kw": [
-    2449,
-    4434,
-    11616,
-    18009,
-    212915,
-    298891
-   ],
-   "people": [
-    3191287
-   ],
-   "recs": [
-    240629,
-    13364,
-    193645,
-    13259,
-    11420,
-    1715492,
-    411019,
-    352197,
-    1096228,
-    913868,
-    26594,
-    869250
+    785457,
+    1116488,
+    621870,
+    33821,
+    673159,
+    1259365,
+    668461,
+    30963,
+    15909,
+    423949,
+    43609,
+    560044
    ]
   },
   {
@@ -3138,7 +3096,7 @@
     "Drama"
    ],
    "imdb_id": "tt35856130",
-   "popularity": 1.8504,
+   "popularity": 1.8855,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -3163,297 +3121,16 @@
    "recs": [
     470044,
     127517,
-    552269,
     27090,
+    552269,
     567690,
     14047,
     14882,
     692989,
     14794,
     16295,
-    459959,
-    397837
-   ]
-  },
-  {
-   "tmdb_id": 1799157,
-   "title": "Thunderbirds 4K Double Bill - Atlantic Inferno / Attack of the Alligators!",
-   "release_date": "2026-11-28",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/cU2sGunvlL2A0auxOi5UTlWpi8i.jpg",
-   "runtime": 100,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Family",
-    "Fantasy",
-    "Science Fiction"
-   ],
-   "imdb_id": null,
-   "popularity": 1.6356,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Thunderbirds is blasting off back to the cinemas once again with a double bill of two classic episodes restored, for the first time ever, in ultra HD with HDR and newly restored 5.1 surround sound.",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    1304024,
-    1217041,
-    121192,
-    10657,
-    198864,
-    157693
-   ],
-   "recs": [
-    46188,
-    411736,
-    11704,
-    287663,
-    32147,
-    789708,
-    14830,
-    422153,
-    877269,
-    33221,
-    839033,
-    230896
-   ]
-  },
-  {
-   "tmdb_id": 1666705,
-   "title": "Cantona",
-   "release_date": "2026-12-07",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/cKAMMOqso5FGGNsugh5mLPjBsxM.jpg",
-   "runtime": 115,
-   "genres": [
-    "Documentary"
-   ],
-   "imdb_id": "tt41593519",
-   "popularity": 1.7933,
-   "tmdb": null,
-   "imdb": 6.7,
-   "imdb_votes": 17,
-   "rt": null,
-   "metacritic": 69.0,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Told largely in his own words, the remarkable story of Eric Cantona's journey from volatile French prodigy to Manchester United legend.",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    1970504,
-    2938895,
-    37758,
-    1141893,
-    59538
-   ],
-   "recs": [
-    240629,
-    1684240,
-    94623,
-    322506,
-    1461714,
-    536841,
-    1059673,
-    508003,
-    557646,
-    450945,
-    473415,
-    361931
-   ]
-  },
-  {
-   "tmdb_id": 1886898,
-   "title": "Michael Sheen: A Stage for Wales",
-   "release_date": "2026-12-19",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/53BLjipQkUmAiwKg41FL3D5lL9D.jpg",
-   "runtime": 59,
-   "genres": [
-    "Documentary"
-   ],
-   "imdb_id": "tt53577701",
-   "popularity": 1.6938,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Michael Sheen launches a new Welsh theatre company with big dreams and bold ambitions. Filmed over two years, this film goes behind the curtain as they prepare for an epic show.",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    2836587,
-    3968,
-    6754524,
-    3596644,
-    2694161
-   ],
-   "recs": [
-    1059673,
-    240629,
-    20561,
-    557646,
-    1723460,
-    20553,
-    94623,
-    20562,
-    1214667,
-    322506,
-    508003,
-    115189
-   ]
-  },
-  {
-   "tmdb_id": 1673706,
-   "title": "Nosebleed",
-   "release_date": "2026-11-27",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/a6bfsjJD6WlNU6BpUOty2STgGOX.jpg",
-   "runtime": 35,
-   "genres": [
-    "Thriller",
-    "Horror",
-    "Drama"
-   ],
-   "imdb_id": "tt36583299",
-   "popularity": 1.6858,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "A psycho-sexual queer thriller which blends fantasy and reality against a backdrop of the deep, dark web; told through the eyes of a prospective serial killer.",
-   "original_title": null,
-   "kw": [
-    158718,
-    250606,
-    257224,
-    272705,
-    363345
-   ],
-   "people": [
-    1638322,
-    3109533,
-    6146073,
-    962609,
-    1931065
-   ],
-   "recs": [
-    777620,
-    57784,
-    50380,
-    132137,
-    399256,
-    899294,
-    979806,
-    1029281,
-    1339206,
-    543917,
-    1330421,
-    721452
-   ]
-  },
-  {
-   "tmdb_id": 1727936,
-   "title": "Amaretti",
-   "release_date": "2026-12-04",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/6GBf05ZpzeXWfzLfl5jE9HCMCxb.jpg",
-   "runtime": 14,
-   "genres": [
-    "Drama"
-   ],
-   "imdb_id": null,
-   "popularity": 1.3677,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "When septuagenarian Lennie's reality is devastated by the discovery of a prolonged, pernicious crime committed against her by her own son, an unexpected connection helps her to begin a journey towards re-forging her fractured identity.",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    1137823,
-    163422,
-    130414,
-    75066
-   ],
-   "recs": [
-    669666,
-    829503,
-    82631,
-    591629,
-    333367,
-    28932,
-    339145,
-    542422,
-    565348,
-    283698,
-    31165,
-    544415
-   ]
-  },
-  {
-   "tmdb_id": 1860196,
-   "title": "Deadcast",
-   "release_date": "2026-12-03",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/2EHieRxfhOQJxJvq71NUCV3un7X.jpg",
-   "runtime": 90,
-   "genres": [
-    "Comedy",
-    "Horror"
-   ],
-   "imdb_id": "tt37825925",
-   "popularity": 1.7236,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Seb and Zach, two best friends with a love of the unexplained, take their podcast Deadcast on the road, determined to investigate Britain’s most infamous supernatural legends firsthand. From haunted motels to cursed warehouses and unexplainable sightings, they chase stories hoping for fame, truth — or at the very least, good content.  But as their journey unfolds, the cases grow darker, their encounters more unsettling, and the line between myth and reality begins to disappear. What starts as a road trip for likes and listens becomes something far more disturbing — and as the horrors mount, their friendship, beliefs, and sanity face a terrifying test.",
-   "original_title": null,
-   "kw": [
-    389897
-   ],
-   "people": [
-    2143327,
-    5223311,
-    4685739,
-    2452677,
-    3260560,
-    2494466
-   ],
-   "recs": [
-    1481603,
-    576004,
-    510388,
-    16281,
-    514847,
-    27381,
-    71628,
-    16288,
-    11797,
-    1500890,
-    338676,
-    19064
+    397837,
+    353728
    ]
   },
   {
@@ -3469,7 +3146,7 @@
     "Comedy"
    ],
    "imdb_id": "tt50017070",
-   "popularity": 1.8136,
+   "popularity": 1.8857,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -3496,17 +3173,109 @@
    ],
    "recs": [
     24014,
-    18693,
-    10297,
     22309,
+    10297,
     31515,
+    177041,
+    16378,
+    19136,
+    43176,
     800301,
     3080,
-    17889,
-    19136,
-    454458,
     1028935,
-    43239
+    454458
+   ]
+  },
+  {
+   "tmdb_id": 1666705,
+   "title": "Cantona",
+   "release_date": "2026-12-07",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/A8fJfaE3TM5zxOSuZihqXovGS0Y.jpg",
+   "runtime": 115,
+   "genres": [
+    "Documentary"
+   ],
+   "imdb_id": "tt41593519",
+   "popularity": 3.8617,
+   "tmdb": null,
+   "imdb": 6.7,
+   "imdb_votes": 17,
+   "rt": null,
+   "metacritic": 69.0,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Told largely in his own words, the remarkable story of Eric Cantona's journey from volatile French prodigy to Manchester United legend.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    1970504,
+    2938895,
+    37758,
+    1141893,
+    59538
+   ],
+   "recs": [
+    240629,
+    1684240,
+    94623,
+    1461714,
+    322506,
+    1059673,
+    508003,
+    450945,
+    536841,
+    557646,
+    361931,
+    473415
+   ]
+  },
+  {
+   "tmdb_id": 1860196,
+   "title": "Deadcast",
+   "release_date": "2026-12-03",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/2EHieRxfhOQJxJvq71NUCV3un7X.jpg",
+   "runtime": 90,
+   "genres": [
+    "Comedy",
+    "Horror"
+   ],
+   "imdb_id": "tt37825925",
+   "popularity": 1.8992,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Seb and Zach, two best friends with a love of the unexplained, take their podcast Deadcast on the road, determined to investigate Britain’s most infamous supernatural legends firsthand. From haunted motels to cursed warehouses and unexplainable sightings, they chase stories hoping for fame, truth — or at the very least, good content.  But as their journey unfolds, the cases grow darker, their encounters more unsettling, and the line between myth and reality begins to disappear. What starts as a road trip for likes and listens becomes something far more disturbing — and as the horrors mount, their friendship, beliefs, and sanity face a terrifying test.",
+   "original_title": null,
+   "kw": [
+    389897
+   ],
+   "people": [
+    2143327,
+    5223311,
+    4685739,
+    2452677,
+    3260560,
+    2494466
+   ],
+   "recs": [
+    576004,
+    1481603,
+    510388,
+    16281,
+    71628,
+    514847,
+    16288,
+    27381,
+    11797,
+    1500890,
+    338676,
+    16159
    ]
   },
   {
@@ -3520,7 +3289,7 @@
     "Drama"
    ],
    "imdb_id": "tt37721516",
-   "popularity": 1.708,
+   "popularity": 1.6272,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -3541,17 +3310,208 @@
    ],
    "recs": [
     997669,
+    520390,
     413452,
     217919,
-    520390,
+    460064,
     552532,
     14882,
+    35030,
     430446,
-    127373,
+    41240,
     31165,
-    426265,
-    82520,
-    35030
+    127373
+   ]
+  },
+  {
+   "tmdb_id": 1886898,
+   "title": "Michael Sheen: A Stage for Wales",
+   "release_date": "2026-12-19",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/53BLjipQkUmAiwKg41FL3D5lL9D.jpg",
+   "runtime": 59,
+   "genres": [
+    "Documentary"
+   ],
+   "imdb_id": "tt53577701",
+   "popularity": 1.752,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Michael Sheen launches a new Welsh theatre company with big dreams and bold ambitions. Filmed over two years, this film goes behind the curtain as they prepare for an epic show.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    2836587,
+    3968,
+    6754524,
+    3596644,
+    2694161
+   ],
+   "recs": [
+    240629,
+    1059673,
+    173210,
+    20561,
+    20553,
+    557646,
+    1723460,
+    94623,
+    20562,
+    508003,
+    193645,
+    322506
+   ]
+  },
+  {
+   "tmdb_id": 1673706,
+   "title": "Nosebleed",
+   "release_date": "2026-11-27",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/a6bfsjJD6WlNU6BpUOty2STgGOX.jpg",
+   "runtime": 35,
+   "genres": [
+    "Thriller",
+    "Horror",
+    "Drama"
+   ],
+   "imdb_id": "tt36583299",
+   "popularity": 2.1053,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "A psycho-sexual queer thriller which blends fantasy and reality against a backdrop of the deep, dark web; told through the eyes of a prospective serial killer.",
+   "original_title": null,
+   "kw": [
+    158718,
+    250606,
+    257224,
+    272705,
+    363345
+   ],
+   "people": [
+    1638322,
+    3109533,
+    6146073,
+    962609,
+    1931065
+   ],
+   "recs": [
+    57784,
+    50380,
+    899294,
+    814800,
+    8461,
+    399256,
+    1029281,
+    1339206,
+    543917,
+    808396,
+    1330421,
+    216580
+   ]
+  },
+  {
+   "tmdb_id": 1799157,
+   "title": "Thunderbirds 4K Double Bill - Atlantic Inferno / Attack of the Alligators!",
+   "release_date": "2026-11-28",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/cU2sGunvlL2A0auxOi5UTlWpi8i.jpg",
+   "runtime": 100,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Family",
+    "Fantasy",
+    "Science Fiction"
+   ],
+   "imdb_id": null,
+   "popularity": 1.593,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Thunderbirds is blasting off back to the cinemas once again with a double bill of two classic episodes restored, for the first time ever, in ultra HD with HDR and newly restored 5.1 surround sound.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    1304024,
+    1217041,
+    121192,
+    10657,
+    198864,
+    157693
+   ],
+   "recs": [
+    46188,
+    411736,
+    789708,
+    11704,
+    32147,
+    287663,
+    14830,
+    33221,
+    877269,
+    422153,
+    230896,
+    284274
+   ]
+  },
+  {
+   "tmdb_id": 1753884,
+   "title": "The Four: No One Fights Alone",
+   "release_date": "2026-12-02",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/wrbg0vWOZNuGT1E6PLSdzFkHlte.jpg",
+   "runtime": 135,
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "imdb_id": null,
+   "popularity": 1.6941,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Shifting from her usual comedic angles to an emotionally charged, character-driven drama, the narrative revolves around Esosa and three fiercely loyal women. When a high-stakes crisis threatens the future of a young man they collectively love, their courage, faith, and mutual bonds are pushed to unimaginable limits.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    1177552,
+    1177552,
+    1804991,
+    5134077,
+    5742060
+   ],
+   "recs": [
+    1472951,
+    785522,
+    591629,
+    422619,
+    10056,
+    283698,
+    1128547,
+    985617,
+    940139,
+    83686,
+    44098,
+    178146
    ]
   },
   {
@@ -3566,7 +3526,7 @@
     "Comedy"
    ],
    "imdb_id": null,
-   "popularity": 1.5418,
+   "popularity": 1.5806,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -3593,15 +3553,102 @@
     353070,
     39834,
     65066,
+    137347,
     8348,
     28059,
-    46724,
     761548,
     1161617,
-    33871,
-    137347,
     24109,
-    65501
+    46724,
+    36521,
+    16958
+   ]
+  },
+  {
+   "tmdb_id": 1727936,
+   "title": "Amaretti",
+   "release_date": "2026-12-04",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/6GBf05ZpzeXWfzLfl5jE9HCMCxb.jpg",
+   "runtime": 14,
+   "genres": [
+    "Drama"
+   ],
+   "imdb_id": null,
+   "popularity": 1.4556,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "When septuagenarian Lennie's reality is devastated by the discovery of a prolonged, pernicious crime committed against her by her own son, an unexpected connection helps her to begin a journey towards re-forging her fractured identity.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    1137823,
+    163422,
+    130414,
+    75066
+   ],
+   "recs": [
+    669666,
+    829503,
+    591629,
+    82631,
+    339145,
+    333367,
+    28932,
+    544415,
+    565348,
+    31165,
+    940139,
+    542422
+   ]
+  },
+  {
+   "tmdb_id": 1708571,
+   "title": "Mirage",
+   "release_date": "2026-12-04",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/yTLtbWwGH9jY1SPa6qMh0o3Fnu1.jpg",
+   "runtime": 70,
+   "genres": [
+    "Drama"
+   ],
+   "imdb_id": "tt43630246",
+   "popularity": 1.3928,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Mirages have been reported along the Spanish coast. A young French woman travels to San Sebastián to observe these visual aberrations. There, she meets a mysterious Portuguese woman who tells her a story from her youth: of obsession, and a gaze that can turn the world inside out.",
+   "original_title": "El espejismo",
+   "kw": [],
+   "people": [
+    1333104,
+    2446598,
+    3790622,
+    590442,
+    937208
+   ],
+   "recs": [
+    468592,
+    127373,
+    339145,
+    520318,
+    217919,
+    34025,
+    15568,
+    20857,
+    1299209,
+    113294,
+    692989,
+    591629
    ]
   },
   {
@@ -3615,7 +3662,7 @@
     "Drama"
    ],
    "imdb_id": "tt41802342",
-   "popularity": 1.2072,
+   "popularity": 1.0634,
    "tmdb": 6.953,
    "imdb": null,
    "imdb_votes": null,
@@ -3637,15 +3684,15 @@
     44164,
     333367,
     542422,
-    520390,
-    127373,
     408299,
+    1212271,
     339145,
+    127373,
+    430446,
     29989,
-    756651,
     113294,
     78363,
-    712120
+    565348
    ]
   },
   {
@@ -3659,7 +3706,7 @@
     "Drama"
    ],
    "imdb_id": "tt36563084",
-   "popularity": 1.1984,
+   "popularity": 1.1668,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -3678,18 +3725,18 @@
     2007875
    ],
    "recs": [
+    520390,
     545237,
     547590,
     552532,
+    35030,
     20857,
     14882,
     30618,
-    35030,
-    475214,
     16759,
-    1435092,
-    692989,
-    1659087
+    475214,
+    1731,
+    40856
    ]
   },
   {
@@ -3704,7 +3751,7 @@
     "Family"
    ],
    "imdb_id": "tt50107544",
-   "popularity": 1.1924,
+   "popularity": 1.1112,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -3730,10 +3777,10 @@
     13759,
     13706,
     870358,
-    381693,
-    1045944,
     21448,
+    381693,
     1780407,
+    1045944,
     13459
    ]
   },
@@ -3748,7 +3795,7 @@
     "Comedy"
    ],
    "imdb_id": "tt38841455",
-   "popularity": 1.1851,
+   "popularity": 1.0801,
    "tmdb": null,
    "imdb": 7.5,
    "imdb_votes": 26,
@@ -3769,259 +3816,16 @@
    "recs": [
     64567,
     1266791,
+    183836,
     1496491,
-    1613021,
-    40411,
-    965791,
-    931461,
     712150,
+    40411,
     41271,
     746333,
-    399896,
-    582570
-   ]
-  },
-  {
-   "tmdb_id": 1616861,
-   "title": "Everything Else Is Noise",
-   "release_date": "2026-11-28",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/4TlqN3wIrXgFnxNHl5hSTFqfojP.jpg",
-   "runtime": 71,
-   "genres": [
-    "Comedy",
-    "Music"
-   ],
-   "imdb_id": "tt39383384",
-   "popularity": 1.039,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": 16,
-   "rt": 100.0,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Rosa, a contemporary music composer, agrees to give her first television interview at her colleague Tere’s apartment to keep it secret from her husband. What begins as a simple professional conversation turns into an absurd and comic portrait of rivalries and affections among three women—Rosa, Tere, and Tere’s daughter Luisa—interrupted by power outages, a constantly barking dog, and the visit of a famous composer. As the interview unravels, family and artistic tensions surface, revealing, with humor, both the fragility of prestige and the strength of complicity.",
-   "original_title": "Lo demás es ruido",
-   "kw": [
-    1233,
-    4434,
-    14755,
-    243710,
-    270404,
-    286239,
-    295809,
-    372979
-   ],
-   "people": [
-    1021436,
-    1043788,
-    6005954,
-    1043872,
-    1018056
-   ],
-   "recs": [
-    26182,
-    17829,
-    28432,
-    8872,
-    15278,
-    45523,
-    14831,
-    244001,
-    129075,
-    8873,
-    11939,
-    57544
-   ]
-  },
-  {
-   "tmdb_id": 1708571,
-   "title": "Mirage",
-   "release_date": "2026-12-04",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/yTLtbWwGH9jY1SPa6qMh0o3Fnu1.jpg",
-   "runtime": 70,
-   "genres": [
-    "Drama"
-   ],
-   "imdb_id": "tt43630246",
-   "popularity": 1.24,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Mirages have been reported along the Spanish coast. A young French woman travels to San Sebastián to observe these visual aberrations. There, she meets a mysterious Portuguese woman who tells her a story from her youth: of obsession, and a gaze that can turn the world inside out.",
-   "original_title": "El espejismo",
-   "kw": [],
-   "people": [
-    1333104,
-    2446598,
-    3790622,
-    590442,
-    937208
-   ],
-   "recs": [
-    468592,
-    127373,
-    520318,
-    339145,
-    1299209,
-    217919,
-    15568,
-    34025,
-    20857,
-    113294,
-    692989,
-    82631
-   ]
-  },
-  {
-   "tmdb_id": 1608175,
-   "title": "Big Polio",
-   "release_date": "2026-12-09",
-   "year": "2026",
-   "poster": null,
-   "runtime": null,
-   "genres": [
-    "Mystery"
-   ],
-   "imdb_id": null,
-   "popularity": 0.9983,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Lost in his own head, a man goes to see a priest, who sends him to an enigmatic guru.",
-   "original_title": null,
-   "kw": [
-    3307,
-    14765,
-    184167,
-    316332
-   ],
-   "people": [
-    5240888,
-    5240894,
-    5926328,
-    5240888,
-    5225315
-   ],
-   "recs": [
-    207932,
-    15659,
-    1159477,
-    11904,
-    396461,
-    2654,
-    437342,
-    519473,
-    8284,
-    2655,
-    632357,
-    619730
-   ]
-  },
-  {
-   "tmdb_id": 1861823,
-   "title": "My Oranges have gone Bad",
-   "release_date": "2027-01-01",
-   "year": "2027",
-   "poster": "https://image.tmdb.org/t/p/w342/h2cxQspF6yIVB5Z3FFY8uVpip0m.jpg",
-   "runtime": 6,
-   "genres": [
-    "Documentary",
-    "Fantasy"
-   ],
-   "imdb_id": null,
-   "popularity": 1.1132,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "An expermental exploration of the body and its impending decay each pasing day",
-   "original_title": null,
-   "kw": [
-    208798,
-    225219,
-    285787,
-    304694
-   ],
-   "people": [
-    4719345,
-    4719345
-   ],
-   "recs": [
-    322506,
-    21925,
-    352197,
-    557646,
-    42314,
-    121831,
-    70703,
-    450945,
-    173205,
-    411201,
-    1515899,
-    24348
-   ]
-  },
-  {
-   "tmdb_id": 1875688,
-   "title": "Blue Light",
-   "release_date": "2026-12-01",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/bZsX3hZNzpDJdxVwFV5YAjtrPIK.jpg",
-   "runtime": 7,
-   "genres": [
-    "Drama",
-    "Horror"
-   ],
-   "imdb_id": null,
-   "popularity": 0.9925,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "A young girl films herself through a morning and a café visit, then comes apart in the blue light of her own notifications.",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    6733206,
-    6733205,
-    6733207,
-    6733208,
-    6733213,
-    6733214,
-    6733204,
-    6733206,
-    6733220
-   ],
-   "recs": [
-    761563,
-    1339206,
-    392818,
-    391262,
-    57784,
-    777620,
-    69141,
-    547590,
-    1020696,
-    43549,
-    30669,
-    14397
+    965791,
+    783573,
+    19489,
+    931461
    ]
   },
   {
@@ -4035,7 +3839,7 @@
     "Drama"
    ],
    "imdb_id": "tt42826707",
-   "popularity": 1.1666,
+   "popularity": 1.1328,
    "tmdb": null,
    "imdb": 6.7,
    "imdb_votes": 35,
@@ -4055,105 +3859,17 @@
    ],
    "recs": [
     764686,
+    35008,
     43920,
     669666,
-    582906,
-    542422,
     44164,
     113294,
     895659,
-    1731,
-    995757,
+    408299,
     127373,
-    15457
-   ]
-  },
-  {
-   "tmdb_id": 1772926,
-   "title": "Devout",
-   "release_date": "2027-01-01",
-   "year": "2027",
-   "poster": "https://image.tmdb.org/t/p/w342/mQwQ1ZgRdEHKf8FfOLpQawt8rMe.jpg",
-   "runtime": 18,
-   "genres": [
-    "Horror",
-    "Romance"
-   ],
-   "imdb_id": null,
-   "popularity": 0.7892,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "A young nun declares that she has been chosen by God, but finds in her sainthood she awakens a much darker presence within her convent.",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    1670435,
-    4948542,
-    4502242,
-    1441635
-   ],
-   "recs": [
-    1041613,
-    1564614,
-    201085,
-    676547,
-    437342,
-    711705,
-    1356236,
-    241855,
-    14397,
-    1020696,
-    979806,
-    1312833
-   ]
-  },
-  {
-   "tmdb_id": 1821537,
-   "title": "Cortex Alpha",
-   "release_date": "2026-05-17",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/lhvSM0AprMt13M3k1b3U3bXkV7M.jpg",
-   "runtime": 15,
-   "genres": [
-    "Science Fiction"
-   ],
-   "imdb_id": "tt40724302",
-   "popularity": 0.8988,
-   "tmdb": null,
-   "imdb": 9.7,
-   "imdb_votes": 21,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Cortex Alpha is the cutting edge of modern medical treatment. When Zora Bartos enrols, she is hopeful they can cure her. She discovers more than expected.",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    5268836,
-    1912011,
-    3257056,
-    5420960,
-    4718217
-   ],
-   "recs": [
-    377264,
-    21874,
-    733317,
-    87101,
-    411143,
-    534,
-    846778,
-    464111,
-    715123,
-    453405,
-    599396,
-    1001835
+    542422,
+    480823,
+    820709
    ]
   },
   {
@@ -4168,7 +3884,7 @@
     "Horror"
    ],
    "imdb_id": null,
-   "popularity": 1.1144,
+   "popularity": 1.0245,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -4205,11 +3921,112 @@
     1500890,
     571384,
     26774,
-    1481608,
     6917,
+    1481608,
     476299,
-    20481,
-    814889
+    814889,
+    20481
+   ]
+  },
+  {
+   "tmdb_id": 1861823,
+   "title": "My Oranges have gone Bad",
+   "release_date": "2027-01-01",
+   "year": "2027",
+   "poster": "https://image.tmdb.org/t/p/w342/h2cxQspF6yIVB5Z3FFY8uVpip0m.jpg",
+   "runtime": 6,
+   "genres": [
+    "Documentary",
+    "Fantasy"
+   ],
+   "imdb_id": null,
+   "popularity": 1.4696,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "An expermental exploration of the body and its impending decay each pasing day",
+   "original_title": null,
+   "kw": [
+    208798,
+    225219,
+    285787,
+    304694
+   ],
+   "people": [
+    4719345,
+    4719345
+   ],
+   "recs": [
+    322506,
+    21925,
+    42314,
+    557646,
+    121831,
+    450945,
+    173210,
+    70703,
+    352197,
+    24348,
+    1515899,
+    869250
+   ]
+  },
+  {
+   "tmdb_id": 1616861,
+   "title": "Everything Else Is Noise",
+   "release_date": "2026-11-28",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/4TlqN3wIrXgFnxNHl5hSTFqfojP.jpg",
+   "runtime": 71,
+   "genres": [
+    "Comedy",
+    "Music"
+   ],
+   "imdb_id": "tt39383384",
+   "popularity": 1.4178,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": 16,
+   "rt": 100.0,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Rosa, a contemporary music composer, agrees to give her first television interview at her colleague Tere’s apartment to keep it secret from her husband. What begins as a simple professional conversation turns into an absurd and comic portrait of rivalries and affections among three women—Rosa, Tere, and Tere’s daughter Luisa—interrupted by power outages, a constantly barking dog, and the visit of a famous composer. As the interview unravels, family and artistic tensions surface, revealing, with humor, both the fragility of prestige and the strength of complicity.",
+   "original_title": "Lo demás es ruido",
+   "kw": [
+    1233,
+    4434,
+    14755,
+    243710,
+    270404,
+    286239,
+    295809,
+    372979
+   ],
+   "people": [
+    1021436,
+    1043788,
+    6005954,
+    1043872,
+    1018056
+   ],
+   "recs": [
+    26182,
+    17829,
+    28432,
+    8872,
+    45523,
+    14831,
+    11939,
+    8873,
+    42839,
+    3063,
+    57544,
+    11356
    ]
   },
   {
@@ -4223,7 +4040,7 @@
     "Documentary"
    ],
    "imdb_id": null,
-   "popularity": 1.0349,
+   "popularity": 1.1113,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -4243,17 +4060,246 @@
    ],
    "recs": [
     240629,
-    565276,
-    1739206,
     450945,
-    1400780,
+    565276,
+    173210,
+    1739206,
     508003,
+    1400780,
     1022256,
-    1059673,
-    557646,
+    69480,
     20562,
-    507256,
-    69480
+    1059673,
+    557646
+   ]
+  },
+  {
+   "tmdb_id": 1881100,
+   "title": "Mare",
+   "release_date": "2026-12-16",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/lLSFX5kZZBMHixbDvSWIhYadQRN.jpg",
+   "runtime": 7,
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "imdb_id": null,
+   "popularity": 1.056,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Ffilm Platfform is proud to present a Ffilm Collective production: MARE.  When your friends aren't who they used to be, who do they become? Early one morning, two estranged friends stumble upon a horse skull in the woods – awakening an ancient spirit and forcing them to confront both a supernatural terror and the ghosts of their past.",
+   "original_title": null,
+   "kw": [
+    6152,
+    270308,
+    319837
+   ],
+   "people": [
+    6742748,
+    6742749,
+    6742746,
+    6742747
+   ],
+   "recs": [
+    880841,
+    513268,
+    1088080,
+    782936,
+    423108,
+    24740,
+    40387,
+    404733,
+    993867,
+    49365,
+    1000173,
+    543917
+   ]
+  },
+  {
+   "tmdb_id": 1821537,
+   "title": "Cortex Alpha",
+   "release_date": "2026-05-17",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/lhvSM0AprMt13M3k1b3U3bXkV7M.jpg",
+   "runtime": 15,
+   "genres": [
+    "Science Fiction"
+   ],
+   "imdb_id": "tt40724302",
+   "popularity": 0.7395,
+   "tmdb": null,
+   "imdb": 9.7,
+   "imdb_votes": 21,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Cortex Alpha is the cutting edge of modern medical treatment. When Zora Bartos enrols, she is hopeful they can cure her. She discovers more than expected.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    5268836,
+    1912011,
+    3257056,
+    5420960,
+    4718217
+   ],
+   "recs": [
+    377264,
+    21874,
+    733317,
+    87101,
+    1189205,
+    411143,
+    534,
+    846778,
+    464111,
+    715123,
+    453405,
+    1001835
+   ]
+  },
+  {
+   "tmdb_id": 1658606,
+   "title": "In Good Repair",
+   "release_date": "2027-01-01",
+   "year": "2027",
+   "poster": null,
+   "runtime": 15,
+   "genres": [
+    "Drama"
+   ],
+   "imdb_id": null,
+   "popularity": 1.0215,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Following the passing of his wife, a devout church warden comes to question his lifelong devotion to the cause.",
+   "original_title": null,
+   "kw": [
+    548,
+    5331,
+    5890,
+    11001
+   ],
+   "people": [
+    6093456
+   ],
+   "recs": [
+    430446,
+    520318,
+    343795,
+    38557,
+    550958,
+    39834,
+    1233655,
+    35030,
+    14882,
+    1196791,
+    974036,
+    1217690
+   ]
+  },
+  {
+   "tmdb_id": 1809504,
+   "title": "Slava: Shooting with Music",
+   "release_date": "2026-12-04",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/hTvsBUbZKzJwvGjZsnFTGrZrSQn.jpg",
+   "runtime": 105,
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "imdb_id": "tt28989492",
+   "popularity": 0.9845,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Sviatoslav Vakarchuk is the lead singer of Okean Elzy, Ukraine's most successful rock band. He is a former politician and activist who has a PhD in theoretical physics. Slava has been compared to Bruce Springsteen and Paul McCartney and his songs are an important part of Ukrainian identity, part of the country's cultural DNA. He is now channeling his talents to liberate his country.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    115561,
+    115560,
+    3968097,
+    2447368,
+    6456664
+   ],
+   "recs": [
+    1447853,
+    1642859,
+    391698,
+    159014,
+    32742,
+    101267,
+    229296,
+    617773,
+    164558,
+    1226841,
+    84342,
+    1134865
+   ]
+  },
+  {
+   "tmdb_id": 1889716,
+   "title": "The Cleaner: Death in the Dolomites",
+   "release_date": "2026-12-22",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/dHd6VmvMDCNqNOQ4ZxgG1zctajY.jpg",
+   "runtime": 58,
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ],
+   "imdb_id": "tt52960359",
+   "popularity": 0.9869,
+   "tmdb": null,
+   "imdb": 5.6,
+   "imdb_votes": 124,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Wicky joins his girlfriend on a Dolomites hiking holiday. After a cleaner vanishes, his crime scene instincts kick in, and he suspects a hotel cover-up.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    1657316,
+    1240641,
+    1234987,
+    11115,
+    62960
+   ],
+   "recs": [
+    14589,
+    122930,
+    1594,
+    14590,
+    1130818,
+    744653,
+    9548,
+    38293,
+    27004,
+    11718,
+    14584,
+    14595
    ]
   },
   {
@@ -4269,7 +4315,7 @@
     "Romance"
    ],
    "imdb_id": "tt37883697",
-   "popularity": 0.8203,
+   "popularity": 0.8586,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -4296,32 +4342,32 @@
    ],
    "recs": [
     8408,
+    28260,
     1339206,
-    777620,
     52015,
-    392818,
-    132137,
     24461,
     17609,
     18256,
-    60437,
     216580,
-    11654
+    60437,
+    11654,
+    591274,
+    11481
    ]
   },
   {
-   "tmdb_id": 1809504,
-   "title": "Slava: Shooting with Music",
-   "release_date": "2026-12-04",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/hTvsBUbZKzJwvGjZsnFTGrZrSQn.jpg",
-   "runtime": 105,
+   "tmdb_id": 1772926,
+   "title": "Devout",
+   "release_date": "2027-01-01",
+   "year": "2027",
+   "poster": "https://image.tmdb.org/t/p/w342/mQwQ1ZgRdEHKf8FfOLpQawt8rMe.jpg",
+   "runtime": 18,
    "genres": [
-    "Documentary",
-    "Music"
+    "Horror",
+    "Romance"
    ],
-   "imdb_id": "tt28989492",
-   "popularity": 0.8519,
+   "imdb_id": null,
+   "popularity": 0.998,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -4329,43 +4375,42 @@
    "metacritic": null,
    "letterboxd": null,
    "letterboxd_url": null,
-   "plot": "Sviatoslav Vakarchuk is the lead singer of Okean Elzy, Ukraine's most successful rock band. He is a former politician and activist who has a PhD in theoretical physics. Slava has been compared to Bruce Springsteen and Paul McCartney and his songs are an important part of Ukrainian identity, part of the country's cultural DNA. He is now channeling his talents to liberate his country.",
+   "plot": "A young nun declares that she has been chosen by God, but finds in her sainthood she awakens a much darker presence within her convent.",
    "original_title": null,
    "kw": [],
    "people": [
-    115561,
-    115560,
-    3968097,
-    2447368,
-    6456664
+    1670435,
+    4948542,
+    4502242,
+    1441635
    ],
    "recs": [
-    1447853,
-    1642859,
-    391698,
-    159014,
-    229296,
-    32742,
-    101267,
-    617773,
-    164558,
-    1171861,
-    42482,
-    1134865
+    1041613,
+    1564614,
+    201085,
+    676547,
+    437342,
+    711705,
+    1356236,
+    241855,
+    14397,
+    979806,
+    1020696,
+    1312833
    ]
   },
   {
-   "tmdb_id": 1632613,
-   "title": "The Siege of Paradise",
+   "tmdb_id": 1616135,
+   "title": "Tutu",
    "release_date": "2026-12-11",
    "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/wNAQmHsRJXstr69eTTJKk2h7Syp.jpg",
-   "runtime": 85,
+   "poster": "https://image.tmdb.org/t/p/w342/4s5z74lAcVwfhJ7IYQyIZ8Z2NEa.jpg",
+   "runtime": 101,
    "genres": [
     "Documentary"
    ],
-   "imdb_id": "tt42047606",
-   "popularity": 0.6746,
+   "imdb_id": "tt39382862",
+   "popularity": 0.7266,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -4373,68 +4418,26 @@
    "metacritic": null,
    "letterboxd": null,
    "letterboxd_url": null,
-   "plot": "In Cinque Terre on Italy’s northern Riviera, fewer than 3,000 locals endure over four million tourists each summer.  Across one chaotic season, six very different lives play out in parallel, revealing a sharply funny and surprisingly tender story of paradise under pressure in the age of social media driven tourism.",
+   "plot": "Through never-before-seen archival footage and first-hand accounts of those who knew him best, the film traces Archbishop Desmond Tutu’s rise as the voice of the oppressed, guided by faith, hope and an understanding of the power of forgiveness.",
    "original_title": null,
    "kw": [],
    "people": [
-    2462853,
-    2462853
+    18747,
+    128550
    ],
    "recs": [
-    557646,
+    94623,
+    21710,
+    240629,
+    1400780,
+    508003,
+    173210,
+    1461714,
+    450945,
+    69480,
+    465871,
     21925,
-    322506,
-    176238,
-    869250,
-    24348,
-    44260,
-    89708,
-    42314,
-    751490,
-    173205,
-    14002
-   ]
-  },
-  {
-   "tmdb_id": 1424261,
-   "title": "UK Holiday",
-   "release_date": "2027-01-01",
-   "year": "2027",
-   "poster": "https://image.tmdb.org/t/p/w342/4y6dhG9XPTMeO8IcaMjROJp5gGU.jpg",
-   "runtime": 120,
-   "genres": [],
-   "imdb_id": "tt29298079",
-   "popularity": 0.6337,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "A UK Holiday is not just a journey; it’s an adventure filled with love, laughter, and unforgettable memories. The story revolves around Aakash, a kind-hearted and adventurous young man, who invites his sister Rekha from the USA to visit the UK for a long-awaited family reunion. Rekha, excited to escape her routine, is thrilled to meet their mother, Subhadra, and sisters Priyanka and Deepika, who already reside in the UK. Aakash ensures this holiday becomes a truly special experience. Together, they explore London’s iconic landmarks like the London Eye and Tower Bridge. The journey takes them to the natural wonder of Durdle Door in Dorset and the charming town of Aldershot. Along the way, they share stories, laughter, and moments of deep connection. This feature film captures the essence of holidays—taking a break, reconnecting with loved ones, and creating memories that last a lifetime. UK Holiday is a celebration of family, adventure, and the joy of togetherness.",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    1326945,
-    1326945,
-    1615064,
-    1358599,
-    5204856
-   ],
-   "recs": [
-    1581,
-    69798,
-    450322,
-    673737,
-    27906,
-    549053,
-    1567605,
-    643882,
-    17979,
-    9641,
-    36269,
-    156711
+    193645
    ]
   },
   {
@@ -4446,7 +4449,7 @@
    "runtime": 12,
    "genres": [],
    "imdb_id": "tt42485309",
-   "popularity": 0.7373,
+   "popularity": 0.6801,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -4467,151 +4470,15 @@
     214086,
     1241983,
     121826,
+    51384,
     77877,
     54663,
-    51384,
+    3011,
     1291335,
     758330,
     15184,
-    3011,
     37348,
-    60541
-   ]
-  },
-  {
-   "tmdb_id": 1889716,
-   "title": "The Cleaner: Death in the Dolomites",
-   "release_date": "2026-12-22",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/dHd6VmvMDCNqNOQ4ZxgG1zctajY.jpg",
-   "runtime": 58,
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Mystery"
-   ],
-   "imdb_id": "tt52960359",
-   "popularity": 0.8361,
-   "tmdb": null,
-   "imdb": 5.6,
-   "imdb_votes": 124,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Wicky joins his girlfriend on a Dolomites hiking holiday. After a cleaner vanishes, his crime scene instincts kick in, and he suspects a hotel cover-up.",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    1657316,
-    1240641,
-    1234987,
-    11115,
-    62960
-   ],
-   "recs": [
-    14589,
-    122930,
-    1594,
-    744653,
-    1130818,
-    14590,
-    9548,
-    27004,
-    38293,
-    11718,
-    14584,
-    158990
-   ]
-  },
-  {
-   "tmdb_id": 1881100,
-   "title": "Mare",
-   "release_date": "2026-12-16",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/lLSFX5kZZBMHixbDvSWIhYadQRN.jpg",
-   "runtime": 7,
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "imdb_id": null,
-   "popularity": 0.9743,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Ffilm Platfform is proud to present a Ffilm Collective production: MARE.  When your friends aren't who they used to be, who do they become? Early one morning, two estranged friends stumble upon a horse skull in the woods – awakening an ancient spirit and forcing them to confront both a supernatural terror and the ghosts of their past.",
-   "original_title": null,
-   "kw": [
-    6152,
-    270308,
-    319837
-   ],
-   "people": [
-    6742748,
-    6742749,
-    6742746,
-    6742747
-   ],
-   "recs": [
-    880841,
-    1104771,
-    513268,
-    1088080,
-    782936,
-    423108,
-    24740,
-    40387,
-    404733,
-    993867,
-    1000173,
-    49365
-   ]
-  },
-  {
-   "tmdb_id": 1616135,
-   "title": "Tutu",
-   "release_date": "2026-12-11",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/4s5z74lAcVwfhJ7IYQyIZ8Z2NEa.jpg",
-   "runtime": 101,
-   "genres": [
-    "Documentary"
-   ],
-   "imdb_id": "tt39382862",
-   "popularity": 0.7651,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Through never-before-seen archival footage and first-hand accounts of those who knew him best, the film traces Archbishop Desmond Tutu’s rise as the voice of the oppressed, guided by faith, hope and an understanding of the power of forgiveness.",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    18747,
-    128550
-   ],
-   "recs": [
-    21710,
-    94623,
-    240629,
-    1400780,
-    508003,
-    1461714,
-    130824,
-    450945,
-    69480,
-    193645,
-    465871,
-    53367
+    39233
    ]
   },
   {
@@ -4625,7 +4492,7 @@
     "Documentary"
    ],
    "imdb_id": "tt37333986",
-   "popularity": 0.6774,
+   "popularity": 0.5871,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": 8,
@@ -4648,17 +4515,186 @@
    ],
    "recs": [
     290802,
+    653579,
     380808,
     576017,
-    396232,
     30966,
-    493106,
-    12698,
-    41116,
-    319152,
-    566368,
+    396232,
     13003,
+    319152,
+    12698,
+    34015,
+    566368,
     84330
+   ]
+  },
+  {
+   "tmdb_id": 1632613,
+   "title": "The Siege of Paradise",
+   "release_date": "2026-12-11",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/wNAQmHsRJXstr69eTTJKk2h7Syp.jpg",
+   "runtime": 85,
+   "genres": [
+    "Documentary"
+   ],
+   "imdb_id": "tt42047606",
+   "popularity": 0.5952,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "In Cinque Terre on Italy’s northern Riviera, fewer than 3,000 locals endure over four million tourists each summer.  Across one chaotic season, six very different lives play out in parallel, revealing a sharply funny and surprisingly tender story of paradise under pressure in the age of social media driven tourism.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    2462853,
+    2462853
+   ],
+   "recs": [
+    21925,
+    557646,
+    322506,
+    173210,
+    176238,
+    869250,
+    24348,
+    44260,
+    39333,
+    23044,
+    89708,
+    33068
+   ]
+  },
+  {
+   "tmdb_id": 1424261,
+   "title": "UK Holiday",
+   "release_date": "2027-01-01",
+   "year": "2027",
+   "poster": "https://image.tmdb.org/t/p/w342/4y6dhG9XPTMeO8IcaMjROJp5gGU.jpg",
+   "runtime": 120,
+   "genres": [],
+   "imdb_id": "tt29298079",
+   "popularity": 0.6568,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "A UK Holiday is not just a journey; it’s an adventure filled with love, laughter, and unforgettable memories. The story revolves around Aakash, a kind-hearted and adventurous young man, who invites his sister Rekha from the USA to visit the UK for a long-awaited family reunion. Rekha, excited to escape her routine, is thrilled to meet their mother, Subhadra, and sisters Priyanka and Deepika, who already reside in the UK. Aakash ensures this holiday becomes a truly special experience. Together, they explore London’s iconic landmarks like the London Eye and Tower Bridge. The journey takes them to the natural wonder of Durdle Door in Dorset and the charming town of Aldershot. Along the way, they share stories, laughter, and moments of deep connection. This feature film captures the essence of holidays—taking a break, reconnecting with loved ones, and creating memories that last a lifetime. UK Holiday is a celebration of family, adventure, and the joy of togetherness.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    1326945,
+    1326945,
+    1615064,
+    1358599,
+    5204856
+   ],
+   "recs": [
+    1581,
+    69798,
+    450322,
+    27906,
+    673737,
+    549053,
+    1567605,
+    643882,
+    17979,
+    550017,
+    9641,
+    156711
+   ]
+  },
+  {
+   "tmdb_id": 1880086,
+   "title": "I love my JCB 2 diggers in Action",
+   "release_date": "2026-12-16",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/3Nm2c7x5sMlEMBbgBdkOSU3gQjZ.jpg",
+   "runtime": null,
+   "genres": [
+    "Animation"
+   ],
+   "imdb_id": null,
+   "popularity": 0.5128,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "IT S THE ACTION-PACKED WORLD OF JCB. I LOVE MY JCB  Join our diggers Jacey , his big sister Bea and their father Big Daddy as they go on an incredible JCB adventure. The team head off to the factory to see how a JCB is actually built! They also marvel at diggers at work on farms and building sites, in the quarries and on the roads.  I LOVE MY JCB 2 Get your dancing shoes on and join Jacey, Bea and Big Daddy on another JCB adventure! Meet Buddy , the first ever digger to dance, and get on site and help build a brand new factory. Come along and get muddy with Jacey and the gang as they explore the workings of this huge building site!  I LOVE MY JCB 3 Diggers are an essential part of a working farm and Jacey, Bea and Big Daddy learn all there is  The Complete Dancing Diggers show in full.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    1574231,
+    1224841
+   ],
+   "recs": [
+    1045644,
+    13757,
+    416153,
+    81003,
+    823609,
+    381693,
+    20007,
+    77951,
+    1371727,
+    430162,
+    41394,
+    13179
+   ]
+  },
+  {
+   "tmdb_id": 1719698,
+   "title": "GINA",
+   "release_date": "2026-10-30",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/oKwUoSIMPJzr1ejeANqL3GLSO1G.jpg",
+   "runtime": 12,
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "imdb_id": null,
+   "popularity": 0.4583,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "After killing a man under the orders of a mysterious criminal organisation, Gina waits alone in a bloodstained apartment for a cleaner who never arrives. As the hours drag on, paranoia, guilt, and the threat of betrayal begin to close in around her. Trapped between the consequences of her actions and the people who orchestrated them, Gina must confront the terrifying reality that she was never meant to escape. A tense and darkly ironic crime thriller about manipulation, accountability, and survival.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    5491805,
+    6303869,
+    6303870,
+    5780799,
+    6024724
+   ],
+   "recs": [
+    979806,
+    70199,
+    14397,
+    551994,
+    1020696,
+    849369,
+    1130276,
+    623520,
+    32540,
+    1241674,
+    543917,
+    1162858
    ]
   },
   {
@@ -4672,7 +4708,7 @@
     "Drama"
    ],
    "imdb_id": null,
-   "popularity": 0.6066,
+   "popularity": 0.641,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -4693,108 +4729,18 @@
     4038486
    ],
    "recs": [
-    157289,
     600274,
+    157289,
     846433,
     20637,
-    112403,
     16056,
     48129,
+    112403,
     92272,
     39834,
     395458,
     14575,
-    283698
-   ]
-  },
-  {
-   "tmdb_id": 1752397,
-   "title": "BIRDMAN 3: Part I",
-   "release_date": "2026-12-18",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/dbnUPEBkgwuBaREkL268dIyHL1V.jpg",
-   "runtime": 7,
-   "genres": [
-    "Horror",
-    "Adventure",
-    "Thriller",
-    "Mystery"
-   ],
-   "imdb_id": null,
-   "popularity": 0.4595,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Birdman 3 concludes the trilogy as the biggest movie yet.  18.12.26 Is Birdsday",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    6679432,
-    6679437,
-    6679435,
-    6679440,
-    6679432,
-    6679435,
-    6679437,
-    6679440
-   ],
-   "recs": [
-    880841,
-    1353117,
-    1180906,
-    1104771,
-    4283,
-    1232933,
-    999205,
-    13059,
-    4959,
-    589594,
-    974453,
-    1338972
-   ]
-  },
-  {
-   "tmdb_id": 1701592,
-   "title": "Chill Out",
-   "release_date": "2026-12-05",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/uAqQalgsIK9oZL4MNC7O3tn0FRT.jpg",
-   "runtime": 11,
-   "genres": [
-    "Animation"
-   ],
-   "imdb_id": null,
-   "popularity": 0.5413,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Zocha is convinced that everyone around her is doing better in life than she is. Focused on her own failures and frustrations, she loses sensitivity to the emotions of others. After many doubts, she decides to attend a student party, which instead of offering a moment of relief turns into chaos. Conversations with friends and confrontation with their successes lead to an emotional outburst, forcing Zocha to face her own inner demons. The film combines a variety of animation techniques – digital and traditional hand-drawn animation, sand animation, and cut-out animation – with live-action footage that reflects the protagonist’s inner state.",
-   "original_title": "Wychilluj",
-   "kw": [],
-   "people": [
-    2870231
-   ],
-   "recs": [
-    926899,
-    48496,
-    416153,
-    758803,
-    291270,
-    30593,
-    81003,
-    858064,
-    40619,
-    9081,
-    303867,
-    381693
+    36521
    ]
   },
   {
@@ -4808,7 +4754,7 @@
     "Music"
    ],
    "imdb_id": null,
-   "popularity": 0.5629,
+   "popularity": 0.5577,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -4830,31 +4776,31 @@
    ],
    "recs": [
     42121,
+    31548,
     6282,
     610120,
-    1371189,
     585244,
+    1371189,
     43689,
-    31548,
     756187,
-    1452168,
+    21525,
     130593,
-    1115009,
-    21525
+    1452168,
+    1115009
    ]
   },
   {
-   "tmdb_id": 1880086,
-   "title": "I love my JCB 2 diggers in Action",
-   "release_date": "2026-12-16",
+   "tmdb_id": 1789022,
+   "title": "E11ven",
+   "release_date": "2026-12-04",
    "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/3Nm2c7x5sMlEMBbgBdkOSU3gQjZ.jpg",
-   "runtime": null,
+   "poster": "https://image.tmdb.org/t/p/w342/sUo2A5HclvNJU2AC826q8Hu0mfM.jpg",
+   "runtime": 14,
    "genres": [
-    "Animation"
+    "Science Fiction"
    ],
-   "imdb_id": null,
-   "popularity": 0.6244,
+   "imdb_id": "tt43945400",
+   "popularity": 0.706,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -4862,26 +4808,161 @@
    "metacritic": null,
    "letterboxd": null,
    "letterboxd_url": null,
-   "plot": "IT S THE ACTION-PACKED WORLD OF JCB. I LOVE MY JCB  Join our diggers Jacey , his big sister Bea and their father Big Daddy as they go on an incredible JCB adventure. The team head off to the factory to see how a JCB is actually built! They also marvel at diggers at work on farms and building sites, in the quarries and on the roads.  I LOVE MY JCB 2 Get your dancing shoes on and join Jacey, Bea and Big Daddy on another JCB adventure! Meet Buddy , the first ever digger to dance, and get on site and help build a brand new factory. Come along and get muddy with Jacey and the gang as they explore the workings of this huge building site!  I LOVE MY JCB 3 Diggers are an essential part of a working farm and Jacey, Bea and Big Daddy learn all there is  The Complete Dancing Diggers show in full.",
+   "plot": "A reclusive scientist's breakthrough experiment into synchronicity reveals that coincidence is not random, but a hidden facet of nature. As reality reorganises itself around her, she realises some truths were never meant to be unveiled.",
    "original_title": null,
    "kw": [],
    "people": [
-    1574231,
-    1224841
+    2222791,
+    2517398,
+    88067,
+    6443985
    ],
    "recs": [
-    1045644,
-    13757,
+    846778,
+    1189205,
+    30694,
+    347548,
+    218425,
+    9383,
+    639771,
+    599396,
+    881415,
+    14510,
+    241855,
+    2687
+   ]
+  },
+  {
+   "tmdb_id": 1701592,
+   "title": "Chill Out",
+   "release_date": "2026-12-05",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/uAqQalgsIK9oZL4MNC7O3tn0FRT.jpg",
+   "runtime": 11,
+   "genres": [
+    "Animation"
+   ],
+   "imdb_id": null,
+   "popularity": 0.3504,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Zocha is convinced that everyone around her is doing better in life than she is. Focused on her own failures and frustrations, she loses sensitivity to the emotions of others. After many doubts, she decides to attend a student party, which instead of offering a moment of relief turns into chaos. Conversations with friends and confrontation with their successes lead to an emotional outburst, forcing Zocha to face her own inner demons. The film combines a variety of animation techniques – digital and traditional hand-drawn animation, sand animation, and cut-out animation – with live-action footage that reflects the protagonist’s inner state.",
+   "original_title": "Wychilluj",
+   "kw": [],
+   "people": [
+    2870231
+   ],
+   "recs": [
+    926899,
+    48496,
     416153,
+    291270,
     81003,
-    381693,
-    20007,
-    823609,
-    64956,
-    77951,
-    1371727,
-    41394,
-    430162
+    40619,
+    758803,
+    858064,
+    30593,
+    9081,
+    303867,
+    511817
+   ]
+  },
+  {
+   "tmdb_id": 1879810,
+   "title": "The Best Present",
+   "release_date": "2026-12-21",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/AstAlnePv4yb9FWA9DIj29kIpLo.jpg",
+   "runtime": 8,
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "imdb_id": "tt53480492",
+   "popularity": 0.4744,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "When Charlie’s parents buy him a giant Christmas teddy, he realises how the power of festive cheer could help him find a real friend. The Best Present is a heartwarming short Christmas film about friendship, kindness and discovering that sometimes the greatest gift of all isn’t something you can wrap.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    6494345,
+    6743681,
+    6743687,
+    6743689,
+    6743691
+   ],
+   "recs": [
+    300686,
+    1114926,
+    138222,
+    406992,
+    84187,
+    30963,
+    381069,
+    356298,
+    14544,
+    33871,
+    31459,
+    30768
+   ]
+  },
+  {
+   "tmdb_id": 1870671,
+   "title": "Crystal Clear",
+   "release_date": "2026-12-07",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/aBgl658cgKHUyVarrKkuheC54T5.jpg",
+   "runtime": 5,
+   "genres": [
+    "Comedy",
+    "Action"
+   ],
+   "imdb_id": null,
+   "popularity": 0.6401,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "A terrible businessman hands out flyers but when he's continuously ignored he goes to see a psychic for help.",
+   "original_title": null,
+   "kw": [
+    14742,
+    186894
+   ],
+   "people": [
+    6727823,
+    6727819,
+    6727820,
+    6675419,
+    6727821
+   ],
+   "recs": [
+    11839,
+    21779,
+    14589,
+    178682,
+    16214,
+    11485,
+    6393,
+    16384,
+    22643,
+    981848,
+    463272,
+    24109
    ]
   },
   {
@@ -4897,7 +4978,7 @@
     "Thriller"
    ],
    "imdb_id": "tt43657968",
-   "popularity": 0.4994,
+   "popularity": 0.6116,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -4922,71 +5003,26 @@
     848439,
     848123,
     32075,
+    19052,
     65650,
     358364,
-    19052,
-    1128546,
-    846956
+    846956,
+    1128546
    ]
   },
   {
-   "tmdb_id": 1658606,
-   "title": "In Good Repair",
-   "release_date": "2027-01-01",
-   "year": "2027",
-   "poster": null,
-   "runtime": 15,
-   "genres": [
-    "Drama"
-   ],
-   "imdb_id": null,
-   "popularity": 0.8841,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Following the passing of his wife, a devout church warden comes to question his lifelong devotion to the cause.",
-   "original_title": null,
-   "kw": [
-    548,
-    5331,
-    5890,
-    11001
-   ],
-   "people": [
-    6093456
-   ],
-   "recs": [
-    430446,
-    520318,
-    343795,
-    550958,
-    38557,
-    1233655,
-    39834,
-    1196791,
-    14882,
-    424201,
-    1217690,
-    974036
-   ]
-  },
-  {
-   "tmdb_id": 1870671,
-   "title": "Crystal Clear",
-   "release_date": "2026-12-07",
+   "tmdb_id": 1696309,
+   "title": "Into the Darkness: The New Adventure",
+   "release_date": "2026-12-05",
    "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/aBgl658cgKHUyVarrKkuheC54T5.jpg",
-   "runtime": 5,
+   "poster": "https://image.tmdb.org/t/p/w342/oUxgOAsKHq5hgZxHDdzBnUmcXux.jpg",
+   "runtime": 14,
    "genres": [
-    "Comedy",
-    "Action"
+    "Science Fiction",
+    "Adventure"
    ],
    "imdb_id": null,
-   "popularity": 0.5153,
+   "popularity": 0.5022,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -4994,32 +5030,30 @@
    "metacritic": null,
    "letterboxd": null,
    "letterboxd_url": null,
-   "plot": "A terrible businessman hands out flyers but when he's continuously ignored he goes to see a psychic for help.",
+   "plot": "Captain Jerico and the crew of his starship go on a mission to find his missing Uncle. On this adventure, they encounter some aliens with strange customs and learn some important lessons about tolerance.",
    "original_title": null,
-   "kw": [
-    14742,
-    186894
-   ],
+   "kw": [],
    "people": [
-    6727823,
-    6727819,
-    6727820,
-    6675419,
-    6727821
+    5638111,
+    6217947,
+    6196162,
+    6218062,
+    6217961,
+    4151719
    ],
    "recs": [
-    21779,
-    11839,
-    178682,
-    16214,
-    11485,
-    981848,
-    6393,
-    14589,
-    16384,
-    22643,
-    463272,
-    24109
+    80274,
+    487186,
+    16068,
+    487509,
+    188927,
+    348350,
+    181812,
+    238603,
+    118340,
+    412656,
+    7450,
+    54138
    ]
   },
   {
@@ -5033,7 +5067,7 @@
     "Drama"
    ],
    "imdb_id": null,
-   "popularity": 0.4611,
+   "popularity": 0.5643,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -5049,32 +5083,35 @@
     6638
    ],
    "recs": [
-    283698,
     28932,
+    283698,
     692989,
     217919,
-    653744,
     4999,
-    600274,
-    669666,
+    653744,
     14882,
-    426265,
+    669666,
+    600274,
     127373,
-    82520
+    426265,
+    76072
    ]
   },
   {
-   "tmdb_id": 1789022,
-   "title": "E11ven",
-   "release_date": "2026-12-04",
+   "tmdb_id": 1752397,
+   "title": "BIRDMAN 3: Part I",
+   "release_date": "2026-12-18",
    "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/sUo2A5HclvNJU2AC826q8Hu0mfM.jpg",
-   "runtime": 14,
+   "poster": "https://image.tmdb.org/t/p/w342/dbnUPEBkgwuBaREkL268dIyHL1V.jpg",
+   "runtime": 7,
    "genres": [
-    "Science Fiction"
+    "Horror",
+    "Adventure",
+    "Thriller",
+    "Mystery"
    ],
-   "imdb_id": "tt43945400",
-   "popularity": 0.5481,
+   "imdb_id": null,
+   "popularity": 0.3991,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -5082,43 +5119,146 @@
    "metacritic": null,
    "letterboxd": null,
    "letterboxd_url": null,
-   "plot": "A reclusive scientist's breakthrough experiment into synchronicity reveals that coincidence is not random, but a hidden facet of nature. As reality reorganises itself around her, she realises some truths were never meant to be unveiled.",
+   "plot": "Birdman 3 concludes the trilogy as the biggest movie yet.  18.12.26 Is Birdsday",
    "original_title": null,
    "kw": [],
    "people": [
-    2222791,
-    2517398,
-    88067,
-    6443985
+    6679432,
+    6679437,
+    6679435,
+    6679440,
+    6679432,
+    6679435,
+    6679437,
+    6679440
    ],
    "recs": [
-    846778,
-    30694,
-    218425,
-    347548,
-    9383,
-    599396,
-    639771,
-    1189205,
-    881415,
-    14510,
-    241855,
-    258075
+    880841,
+    1180906,
+    1353117,
+    36567,
+    999205,
+    4283,
+    1232933,
+    13059,
+    4959,
+    522016,
+    589594,
+    974453
    ]
   },
   {
-   "tmdb_id": 1719698,
-   "title": "GINA",
-   "release_date": "2026-10-30",
+   "tmdb_id": 1889223,
+   "title": "Closure",
+   "release_date": "2026-12-10",
    "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/oKwUoSIMPJzr1ejeANqL3GLSO1G.jpg",
-   "runtime": 12,
+   "poster": "https://image.tmdb.org/t/p/w342/nWrG0zlUYaU3Xuer9bZMgkoyE9d.jpg",
+   "runtime": 6,
    "genres": [
-    "Horror",
+    "Romance",
+    "Drama",
+    "Fantasy"
+   ],
+   "imdb_id": null,
+   "popularity": 0.4584,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "At the busiest time of year, Lucas learns to cope with the separation between him and his girlfriend Emma. While grieving Lucas finds a Christmas present in his room that he never got the chance to give Emma. As he finds the gift Emma appears as he gets a few more minutes with her to gain closure and to have a final goodbye.",
+   "original_title": null,
+   "kw": [
+    2860,
+    5407,
+    9840,
+    9673,
+    9872,
+    207317
+   ],
+   "people": [
+    5509587,
+    6325101,
+    6309631
+   ],
+   "recs": [
+    51384,
+    470610,
+    745376,
+    31005,
+    421760,
+    552017,
+    310972,
+    1100099,
+    474977,
+    14834,
+    447362,
+    550231
+   ]
+  },
+  {
+   "tmdb_id": 1875949,
+   "title": "The Advent",
+   "release_date": "2026-12-11",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/aYQIxy2uP0aC1GN2AwZ1UfGbfyp.jpg",
+   "runtime": 7,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "imdb_id": null,
+   "popularity": 0.5063,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "After receiving a mysterious advent calendar from his friend, Mikey learns to not be greedy this Christmas.",
+   "original_title": null,
+   "kw": [
+    3713,
+    3307,
+    207317
+   ],
+   "people": [
+    5871037,
+    6734124,
+    6734125,
+    5892824
+   ],
+   "recs": [
+    567604,
+    981848,
+    845781,
+    870358,
+    1260649,
+    1046032,
+    592834,
+    260825,
+    772,
+    9279,
+    27190,
+    645757
+   ]
+  },
+  {
+   "tmdb_id": 1870326,
+   "title": "ERROR 404",
+   "release_date": "2027-01-01",
+   "year": "2027",
+   "poster": "https://image.tmdb.org/t/p/w342/m84ls4nsVQt0FLXvD2JWu2xYnZs.jpg",
+   "runtime": 5,
+   "genres": [
     "Thriller"
    ],
    "imdb_id": null,
-   "popularity": 0.6115,
+   "popularity": 0.4049,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -5126,29 +5266,30 @@
    "metacritic": null,
    "letterboxd": null,
    "letterboxd_url": null,
-   "plot": "After killing a man under the orders of a mysterious criminal organisation, Gina waits alone in a bloodstained apartment for a cleaner who never arrives. As the hours drag on, paranoia, guilt, and the threat of betrayal begin to close in around her. Trapped between the consequences of her actions and the people who orchestrated them, Gina must confront the terrifying reality that she was never meant to escape. A tense and darkly ironic crime thriller about manipulation, accountability, and survival.",
+   "plot": "Taking a wrong turn, pressing a wrong button... When all doors seem to be unrecognizable from each other, you never know which step brings you closer to your demise. A faceless character gets lost in a never-ending mix of corridors and stairs, trying desperately to remember how he ended up in the elevator that got him there in the first place. Wandering around a weirdly familiar space, betrayed by his senses, he can’t help but question if he is stuck in a lucid nightmare or if it’s the reality itself that has something horrid coming his way. With a video camera found in the lift, he records his attempts at finding salvation from what seems to be an endless purgatory. As his “found footage” style clips mix up with still shots of corridors, empty corridors get flooded with nonsensical missing person posters and suffocating white noise.",
    "original_title": null,
-   "kw": [],
+   "kw": [
+    12565,
+    163053
+   ],
    "people": [
-    5491805,
-    6303869,
-    6303870,
-    5780799,
-    6024724
+    6726520,
+    6726530,
+    6726520
    ],
    "recs": [
-    979806,
-    70199,
-    14397,
-    1020696,
-    551994,
-    849369,
-    32540,
-    1130276,
-    623520,
-    1241674,
-    899294,
-    543917
+    11167,
+    273271,
+    423087,
+    227719,
+    1482547,
+    40387,
+    1644,
+    328480,
+    26654,
+    10056,
+    20482,
+    22596
    ]
   },
   {
@@ -5163,7 +5304,7 @@
     "Mystery"
    ],
    "imdb_id": null,
-   "popularity": 0.3463,
+   "popularity": 0.3485,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -5192,374 +5333,13 @@
     4174,
     30943,
     20482,
+    137217,
     1212271,
-    300542,
     10056,
+    64868,
     985617,
     422619,
-    145197,
     42222
-   ]
-  },
-  {
-   "tmdb_id": 1870326,
-   "title": "ERROR 404",
-   "release_date": "2027-01-01",
-   "year": "2027",
-   "poster": "https://image.tmdb.org/t/p/w342/m84ls4nsVQt0FLXvD2JWu2xYnZs.jpg",
-   "runtime": 5,
-   "genres": [
-    "Thriller"
-   ],
-   "imdb_id": null,
-   "popularity": 0.3551,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Taking a wrong turn, pressing a wrong button... When all doors seem to be unrecognizable from each other, you never know which step brings you closer to your demise. A faceless character gets lost in a never-ending mix of corridors and stairs, trying desperately to remember how he ended up in the elevator that got him there in the first place. Wandering around a weirdly familiar space, betrayed by his senses, he can’t help but question if he is stuck in a lucid nightmare or if it’s the reality itself that has something horrid coming his way. With a video camera found in the lift, he records his attempts at finding salvation from what seems to be an endless purgatory. As his “found footage” style clips mix up with still shots of corridors, empty corridors get flooded with nonsensical missing person posters and suffocating white noise.",
-   "original_title": null,
-   "kw": [
-    12565,
-    163053
-   ],
-   "people": [
-    6726520,
-    6726530,
-    6726520
-   ],
-   "recs": [
-    11167,
-    273271,
-    19345,
-    707408,
-    423087,
-    306947,
-    227719,
-    328480,
-    40387,
-    426,
-    993867,
-    537138
-   ]
-  },
-  {
-   "tmdb_id": 1879810,
-   "title": "The Best Present",
-   "release_date": "2026-12-21",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/AstAlnePv4yb9FWA9DIj29kIpLo.jpg",
-   "runtime": 8,
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "imdb_id": "tt53480492",
-   "popularity": 0.5215,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "When Charlie’s parents buy him a giant Christmas teddy, he realises how the power of festive cheer could help him find a real friend. The Best Present is a heartwarming short Christmas film about friendship, kindness and discovering that sometimes the greatest gift of all isn’t something you can wrap.",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    6494345,
-    6743681,
-    6743687,
-    6743689,
-    6743691
-   ],
-   "recs": [
-    300686,
-    1114926,
-    406992,
-    138222,
-    84187,
-    381069,
-    31459,
-    79325,
-    356298,
-    33871,
-    14544,
-    674610
-   ]
-  },
-  {
-   "tmdb_id": 1875949,
-   "title": "The Advent",
-   "release_date": "2026-12-11",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/aYQIxy2uP0aC1GN2AwZ1UfGbfyp.jpg",
-   "runtime": 7,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy"
-   ],
-   "imdb_id": null,
-   "popularity": 0.411,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "After receiving a mysterious advent calendar from his friend, Mikey learns to not be greedy this Christmas.",
-   "original_title": null,
-   "kw": [
-    3713,
-    3307,
-    207317
-   ],
-   "people": [
-    5871037,
-    6734124,
-    6734125,
-    5892824
-   ],
-   "recs": [
-    567604,
-    845781,
-    870358,
-    1260649,
-    1046032,
-    592834,
-    260825,
-    1319969,
-    50327,
-    772,
-    27190,
-    9279
-   ]
-  },
-  {
-   "tmdb_id": 1889223,
-   "title": "Closure",
-   "release_date": "2026-12-10",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/nWrG0zlUYaU3Xuer9bZMgkoyE9d.jpg",
-   "runtime": 6,
-   "genres": [
-    "Romance",
-    "Drama",
-    "Fantasy"
-   ],
-   "imdb_id": null,
-   "popularity": 0.4229,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "At the busiest time of year, Lucas learns to cope with the separation between him and his girlfriend Emma. While grieving Lucas finds a Christmas present in his room that he never got the chance to give Emma. As he finds the gift Emma appears as he gets a few more minutes with her to gain closure and to have a final goodbye.",
-   "original_title": null,
-   "kw": [
-    2860,
-    5407,
-    9840,
-    9673,
-    9872,
-    207317
-   ],
-   "people": [
-    5509587,
-    6325101,
-    6309631
-   ],
-   "recs": [
-    51384,
-    745376,
-    552017,
-    421760,
-    31005,
-    310972,
-    1100099,
-    474977,
-    14834,
-    447362,
-    550231,
-    764104
-   ]
-  },
-  {
-   "tmdb_id": 1797227,
-   "title": "Coscine di Pollo",
-   "release_date": "2026-12-05",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/1GrLYwUDQFE58ZYjZkVlKtGWm4O.jpg",
-   "runtime": 12,
-   "genres": [
-    "Drama"
-   ],
-   "imdb_id": "tt39366554",
-   "popularity": 0.3023,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "*Coscine di Pollo* tells the story of Dania, David, and Anna, a Jewish family struggling to survive during World War II. On October 16, 1943, 1,200 Jews were rounded up in Rome and deported to camps in Austria. David and Dania managed to help little Anna escape, at the cost of their own lives. Many years later, Anna recounts that day to her granddaughter Ester, but in the style of a fairy tale—featuring a dragon, a princess, and a magical fairy.",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    6548580
-   ],
-   "recs": [
-    82520,
-    29989,
-    550958,
-    41240,
-    333367,
-    1583853,
-    541660,
-    14882,
-    49133,
-    654894,
-    520736,
-    997669
-   ]
-  },
-  {
-   "tmdb_id": 1696309,
-   "title": "Into the Darkness: The New Adventure",
-   "release_date": "2026-12-05",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/oUxgOAsKHq5hgZxHDdzBnUmcXux.jpg",
-   "runtime": 14,
-   "genres": [
-    "Science Fiction",
-    "Adventure"
-   ],
-   "imdb_id": null,
-   "popularity": 0.4993,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Captain Jerico and the crew of his starship go on a mission to find his missing Uncle. On this adventure, they encounter some aliens with strange customs and learn some important lessons about tolerance.",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    5638111,
-    6217947,
-    6196162,
-    6218062,
-    6217961,
-    4151719
-   ],
-   "recs": [
-    80274,
-    487509,
-    487186,
-    16068,
-    188927,
-    348350,
-    181812,
-    238603,
-    118340,
-    412656,
-    7450,
-    54138
-   ]
-  },
-  {
-   "tmdb_id": 1661297,
-   "title": "Prize",
-   "release_date": "2026-12-01",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/slBhv5AFt0wYfyxg31bdUnMhwwR.jpg",
-   "runtime": null,
-   "genres": [],
-   "imdb_id": null,
-   "popularity": 0.3391,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "A young rower is pushed beyond his limits by an ambitious new coxswain.",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    2898700
-   ],
-   "recs": [
-    821427,
-    157289,
-    310135,
-    50914,
-    41602,
-    447362,
-    823452,
-    583083,
-    800301,
-    429415,
-    113294,
-    1723460
-   ]
-  },
-  {
-   "tmdb_id": 1866710,
-   "title": "Leftovers: Burnt Ends",
-   "release_date": "2026-12-07",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/87WC7g2sgWv2Rqm0ZrOZ5anYXAp.jpg",
-   "runtime": 3,
-   "genres": [
-    "Drama"
-   ],
-   "imdb_id": null,
-   "popularity": 0.3282,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "Part two, of a strained mother and daughter relationship shown before the passing of the mother. exploring moments left unsaid before the loss of a loved one.",
-   "original_title": null,
-   "kw": [
-    3130,
-    285902,
-    316421,
-    346087
-   ],
-   "people": [
-    6272220,
-    6724726,
-    6724727
-   ],
-   "recs": [
-    25994,
-    187541,
-    1317149,
-    333367,
-    544415,
-    477657,
-    574151,
-    29989,
-    339145,
-    139200,
-    542422,
-    777270
    ]
   },
   {
@@ -5571,7 +5351,7 @@
    "runtime": 3,
    "genres": [],
    "imdb_id": null,
-   "popularity": 0.34,
+   "popularity": 0.4004,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -5598,7 +5378,132 @@
     1585,
     13764,
     770156,
-    1028541
+    13396
+   ]
+  },
+  {
+   "tmdb_id": 1661297,
+   "title": "Prize",
+   "release_date": "2026-12-01",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/slBhv5AFt0wYfyxg31bdUnMhwwR.jpg",
+   "runtime": null,
+   "genres": [],
+   "imdb_id": null,
+   "popularity": 0.4106,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "A young rower is pushed beyond his limits by an ambitious new coxswain.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    2898700
+   ],
+   "recs": [
+    821427,
+    310135,
+    157289,
+    41602,
+    447362,
+    50914,
+    823452,
+    583083,
+    1723460,
+    800301,
+    429415,
+    113294
+   ]
+  },
+  {
+   "tmdb_id": 1866710,
+   "title": "Leftovers: Burnt Ends",
+   "release_date": "2026-12-07",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/87WC7g2sgWv2Rqm0ZrOZ5anYXAp.jpg",
+   "runtime": 3,
+   "genres": [
+    "Drama"
+   ],
+   "imdb_id": null,
+   "popularity": 0.4055,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Part two, of a strained mother and daughter relationship shown before the passing of the mother. exploring moments left unsaid before the loss of a loved one.",
+   "original_title": null,
+   "kw": [
+    3130,
+    285902,
+    316421,
+    346087
+   ],
+   "people": [
+    6272220,
+    6724726,
+    6724727
+   ],
+   "recs": [
+    25994,
+    187541,
+    1317149,
+    574151,
+    333367,
+    544415,
+    339145,
+    477657,
+    29989,
+    447655,
+    777270,
+    67809
+   ]
+  },
+  {
+   "tmdb_id": 1797227,
+   "title": "Coscine di Pollo",
+   "release_date": "2026-12-05",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/1GrLYwUDQFE58ZYjZkVlKtGWm4O.jpg",
+   "runtime": 12,
+   "genres": [
+    "Drama"
+   ],
+   "imdb_id": "tt39366554",
+   "popularity": 0.2803,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "*Coscine di Pollo* tells the story of Dania, David, and Anna, a Jewish family struggling to survive during World War II. On October 16, 1943, 1,200 Jews were rounded up in Rome and deported to camps in Austria. David and Dania managed to help little Anna escape, at the cost of their own lives. Many years later, Anna recounts that day to her granddaughter Ester, but in the style of a fairy tale—featuring a dragon, a princess, and a magical fairy.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    6548580
+   ],
+   "recs": [
+    82520,
+    29989,
+    550958,
+    41240,
+    538362,
+    333367,
+    14882,
+    541660,
+    1583853,
+    49133,
+    45799,
+    475214
    ]
   },
   {
@@ -5610,7 +5515,7 @@
    "runtime": 2,
    "genres": [],
    "imdb_id": null,
-   "popularity": 0.2245,
+   "popularity": 0.1913,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -5626,17 +5531,17 @@
    ],
    "recs": [
     470044,
-    692989,
     44944,
+    692989,
     70706,
-    11167,
     543803,
-    1283320,
-    588207,
-    989662,
-    42188,
+    11167,
     549675,
-    44472
+    989662,
+    588207,
+    13185,
+    42188,
+    20178
    ]
   },
   {
@@ -5650,7 +5555,7 @@
     "Documentary"
    ],
    "imdb_id": null,
-   "popularity": 0.1881,
+   "popularity": 0.1504,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -5671,16 +5576,56 @@
    "recs": [
     1723460,
     14002,
-    169760,
-    1461714,
     493099,
-    352197,
-    173205,
-    1400780,
+    1461714,
+    169760,
     1853,
-    366696,
+    1400780,
+    173205,
     20561,
+    366696,
+    407806,
     44260
+   ]
+  },
+  {
+   "tmdb_id": 1797201,
+   "title": "Up in the Air",
+   "release_date": "2026-12-05",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/8d8mzi8CvbrxJRlC3WiWU6YCh5y.jpg",
+   "runtime": 15,
+   "genres": [
+    "Documentary"
+   ],
+   "imdb_id": null,
+   "popularity": 0.1454,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "A story of two people with different lives and different struggles both guided by their ability to look for hope. Tony is from Pakistan and having lived under the radar in Glasgow for 12 years has finally found the courage to apply for asylum, even though it means risking deportation. Anne, born and bred in Clydebank, has faced down multiple personal tragedies but finds an inspiring joy in the airplanes that soar over her home. A film about two unrelated but interrelated people who share a city and a sky.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    5399773
+   ],
+   "recs": [
+    1400780,
+    94623,
+    20561,
+    240629,
+    1461714,
+    1723460,
+    173210,
+    1114590,
+    21710,
+    322506,
+    180314,
+    869250
    ]
   },
   {
@@ -5692,7 +5637,7 @@
    "runtime": 5,
    "genres": [],
    "imdb_id": null,
-   "popularity": 0.1536,
+   "popularity": 0.1865,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -5706,17 +5651,57 @@
    "people": [],
    "recs": [
     12268,
-    1010820,
     1010823,
     14008,
+    1010820,
     554241,
     1010819,
-    1010818,
     37136,
+    1010818,
     107380,
+    38812,
     1901,
-    1010821,
-    284019
+    1010821
+   ]
+  },
+  {
+   "tmdb_id": 1797214,
+   "title": "The Other Side of Paradise",
+   "release_date": "2026-12-04",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/w5I5lDwfank5l34qazuzvFfDgmH.jpg",
+   "runtime": 4,
+   "genres": [
+    "Documentary"
+   ],
+   "imdb_id": null,
+   "popularity": 0.1576,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "The Other Side of Paradise is an intimate diary film shot on Super8, tracing summer days spent on Andros island through drifting images, field recordings, and a voiceover that lingers somewhere between memory, confession and documentary observation. Beneath its serenity runs a quiet unease: water shortages, climate strain, and a subtle grief for what feels both fleeting and already changing.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    6548561
+   ],
+   "recs": [
+    508003,
+    20561,
+    557646,
+    173210,
+    69480,
+    21925,
+    1723460,
+    51863,
+    240629,
+    20553,
+    24977,
+    21710
    ]
   },
   {
@@ -5734,7 +5719,7 @@
     "Music"
    ],
    "imdb_id": null,
-   "popularity": 0.1077,
+   "popularity": 0.1275,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -5754,14 +5739,52 @@
     763568,
     1371727,
     24034,
-    560044,
     347688,
+    560044,
     892153,
-    315064,
     20343,
     939210,
-    400157,
-    24884
+    315064,
+    24884,
+    14787
+   ]
+  },
+  {
+   "tmdb_id": 1797232,
+   "title": "Tainted Eyelids",
+   "release_date": "2026-12-04",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/gf3Mmrvos6DzP1lT55nrzzBp48Z.jpg",
+   "runtime": 10,
+   "genres": [],
+   "imdb_id": null,
+   "popularity": 0.088,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "A young woman is lost between her dreams and reality, searching for meaning amidst the distorted visions she has of her own reflection.",
+   "original_title": "Párpados Pintados",
+   "kw": [],
+   "people": [
+    6548599
+   ],
+   "recs": [
+    589820,
+    19214,
+    27040,
+    1315986,
+    131634,
+    548066,
+    1319965,
+    103332,
+    283378,
+    465136,
+    14517,
+    39467
    ]
   },
   {
@@ -5777,7 +5800,7 @@
     "Thriller"
    ],
    "imdb_id": null,
-   "popularity": 0.0819,
+   "popularity": 0.1343,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -5798,68 +5821,30 @@
    "recs": [
     740903,
     993867,
-    849369,
     40387,
-    9785,
+    849369,
     47553,
     39925,
-    1086260,
-    49730,
     13581,
+    49730,
+    1086260,
     24655,
-    739990
+    739990,
+    37618
    ]
   },
   {
-   "tmdb_id": 1797201,
-   "title": "Up in the Air",
-   "release_date": "2026-12-05",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/8d8mzi8CvbrxJRlC3WiWU6YCh5y.jpg",
-   "runtime": 15,
-   "genres": [
-    "Documentary"
-   ],
-   "imdb_id": null,
-   "popularity": 0.1697,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "A story of two people with different lives and different struggles both guided by their ability to look for hope. Tony is from Pakistan and having lived under the radar in Glasgow for 12 years has finally found the courage to apply for asylum, even though it means risking deportation. Anne, born and bred in Clydebank, has faced down multiple personal tragedies but finds an inspiring joy in the airplanes that soar over her home. A film about two unrelated but interrelated people who share a city and a sky.",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    5399773
-   ],
-   "recs": [
-    1400780,
-    94623,
-    20561,
-    240629,
-    1114590,
-    1461714,
-    1723460,
-    21710,
-    322506,
-    180314,
-    869250,
-    193645
-   ]
-  },
-  {
-   "tmdb_id": 1797232,
-   "title": "Tainted Eyelids",
+   "tmdb_id": 1797166,
+   "title": "The Unspoken Path",
    "release_date": "2026-12-04",
    "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/gf3Mmrvos6DzP1lT55nrzzBp48Z.jpg",
-   "runtime": 10,
-   "genres": [],
+   "poster": "https://image.tmdb.org/t/p/w342/xEeRuwk2me08t4opm2hBcb8u1an.jpg",
+   "runtime": 4,
+   "genres": [
+    "Drama"
+   ],
    "imdb_id": null,
-   "popularity": 0.0822,
+   "popularity": 0.0977,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -5867,25 +5852,74 @@
    "metacritic": null,
    "letterboxd": null,
    "letterboxd_url": null,
-   "plot": "A young woman is lost between her dreams and reality, searching for meaning amidst the distorted visions she has of her own reflection.",
-   "original_title": "Párpados Pintados",
-   "kw": [],
+   "plot": "The Unspoken Path is a tender short film in British Sign Language about love, distance, and the things left unsaid. Over an intimate dinner, one person struggles to reveal life-changing news — a new job abroad — but discovers that love is stronger than fear. Written and directed by first-time filmmaker Nicole Kenny and produced through Solar Bear’s Solar Reels film school, this moving story captures the quiet power of connection.",
+   "original_title": null,
+   "kw": [
+    386066
+   ],
    "people": [
-    6548599
+    6433833,
+    6548496,
+    6548498,
+    6548499
    ],
    "recs": [
-    589820,
-    19214,
-    1315986,
-    131634,
-    548066,
-    1319965,
-    103332,
-    283378,
-    39467,
-    465136,
-    27040,
-    14517
+    14882,
+    364223,
+    41240,
+    49007,
+    82520,
+    187541,
+    24186,
+    159389,
+    214096,
+    1212271,
+    70706,
+    333367
+   ]
+  },
+  {
+   "tmdb_id": 1797236,
+   "title": "Cardboard Echo",
+   "release_date": "2026-12-04",
+   "year": "2026",
+   "poster": "https://image.tmdb.org/t/p/w342/iXHICCsh17xGzwjYFC6VxOYNkCG.jpg",
+   "runtime": 15,
+   "genres": [
+    "Drama"
+   ],
+   "imdb_id": null,
+   "popularity": 0.041,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "As her family begins to fall apart, a young girl retreats into a handmade cardboard world where everything can remain whole. But when reality becomes impossible to ignore, she must confront the limits of imagination and learn to let go of the fragile illusion she has built.",
+   "original_title": "Картонное эхо",
+   "kw": [],
+   "people": [
+    6548620,
+    6548612,
+    6548616,
+    6548618,
+    6548619
+   ],
+   "recs": [
+    653708,
+    545237,
+    542422,
+    15568,
+    127373,
+    547590,
+    57784,
+    41240,
+    20857,
+    785522,
+    34025,
+    591629
    ]
   },
   {
@@ -5899,7 +5933,7 @@
     "Comedy"
    ],
    "imdb_id": "tt9994201",
-   "popularity": 0.0577,
+   "popularity": 0.0619,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -5922,54 +5956,14 @@
     91739,
     24109,
     505159,
-    38606,
-    74510,
-    1643567,
-    12268,
-    28333,
-    36267,
     70076,
-    573910
-   ]
-  },
-  {
-   "tmdb_id": 1797214,
-   "title": "The Other Side of Paradise",
-   "release_date": "2026-12-04",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/w5I5lDwfank5l34qazuzvFfDgmH.jpg",
-   "runtime": 4,
-   "genres": [
-    "Documentary"
-   ],
-   "imdb_id": null,
-   "popularity": 0.1173,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "The Other Side of Paradise is an intimate diary film shot on Super8, tracing summer days spent on Andros island through drifting images, field recordings, and a voiceover that lingers somewhere between memory, confession and documentary observation. Beneath its serenity runs a quiet unease: water shortages, climate strain, and a subtle grief for what feels both fleeting and already changing.",
-   "original_title": null,
-   "kw": [],
-   "people": [
-    6548561
-   ],
-   "recs": [
-    508003,
-    20561,
-    557646,
-    1723460,
-    21925,
-    69480,
-    51863,
-    240629,
-    24977,
-    322506,
-    21710,
-    193645
+    38606,
+    36267,
+    12268,
+    1643567,
+    74510,
+    28333,
+    55541
    ]
   },
   {
@@ -5984,7 +5978,7 @@
     "Romance"
    ],
    "imdb_id": null,
-   "popularity": 0.0577,
+   "popularity": 0.0813,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -6002,17 +5996,17 @@
    ],
    "recs": [
     686142,
-    410366,
-    228205,
-    361475,
     77744,
+    228205,
     51384,
+    361475,
+    410366,
     550231,
-    29946,
     57412,
+    47760,
     40165,
-    585244,
-    276401
+    29946,
+    585244
    ]
   },
   {
@@ -6026,7 +6020,7 @@
     "Documentary"
    ],
    "imdb_id": null,
-   "popularity": 0.0535,
+   "popularity": 0.0437,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -6042,6 +6036,7 @@
    ],
    "recs": [
     240629,
+    173210,
     193645,
     21710,
     94623,
@@ -6050,8 +6045,7 @@
     1723460,
     20561,
     69480,
-    1400780,
-    173210,
+    20553,
     543803
    ]
   },
@@ -6066,7 +6060,7 @@
     "Animation"
    ],
    "imdb_id": null,
-   "popularity": 0.0522,
+   "popularity": 0.0534,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -6084,104 +6078,15 @@
     116711,
     416153,
     926899,
-    554594,
     68501,
+    554594,
     13179,
     778855,
-    87193,
-    627661,
     560044,
-    118249,
-    367326
-   ]
-  },
-  {
-   "tmdb_id": 1797166,
-   "title": "The Unspoken Path",
-   "release_date": "2026-12-04",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/xEeRuwk2me08t4opm2hBcb8u1an.jpg",
-   "runtime": 4,
-   "genres": [
-    "Drama"
-   ],
-   "imdb_id": null,
-   "popularity": 0.0709,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "The Unspoken Path is a tender short film in British Sign Language about love, distance, and the things left unsaid. Over an intimate dinner, one person struggles to reveal life-changing news — a new job abroad — but discovers that love is stronger than fear. Written and directed by first-time filmmaker Nicole Kenny and produced through Solar Bear’s Solar Reels film school, this moving story captures the quiet power of connection.",
-   "original_title": null,
-   "kw": [
-    386066
-   ],
-   "people": [
-    6433833,
-    6548496,
-    6548498,
-    6548499
-   ],
-   "recs": [
-    14882,
-    41240,
-    364223,
-    82520,
-    187541,
-    49007,
-    159389,
-    214096,
-    1212271,
-    70706,
-    333367,
-    184341
-   ]
-  },
-  {
-   "tmdb_id": 1797236,
-   "title": "Cardboard Echo",
-   "release_date": "2026-12-04",
-   "year": "2026",
-   "poster": "https://image.tmdb.org/t/p/w342/iXHICCsh17xGzwjYFC6VxOYNkCG.jpg",
-   "runtime": 15,
-   "genres": [
-    "Drama"
-   ],
-   "imdb_id": null,
-   "popularity": 0.0618,
-   "tmdb": null,
-   "imdb": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metacritic": null,
-   "letterboxd": null,
-   "letterboxd_url": null,
-   "plot": "As her family begins to fall apart, a young girl retreats into a handmade cardboard world where everything can remain whole. But when reality becomes impossible to ignore, she must confront the limits of imagination and learn to let go of the fragile illusion she has built.",
-   "original_title": "Картонное эхо",
-   "kw": [],
-   "people": [
-    6548620,
-    6548612,
-    6548616,
-    6548618,
-    6548619
-   ],
-   "recs": [
-    653708,
-    542422,
-    545237,
-    15568,
-    127373,
-    547590,
-    785522,
-    57784,
-    41240,
-    20857,
-    773543,
-    34025
+    106930,
+    367326,
+    627661,
+    67661
    ]
   },
   {
@@ -6193,7 +6098,7 @@
    "runtime": 9,
    "genres": [],
    "imdb_id": null,
-   "popularity": 0.0323,
+   "popularity": 0.0925,
    "tmdb": null,
    "imdb": null,
    "imdb_votes": null,
@@ -6209,15 +6114,54 @@
     12227,
     64866,
     1319969,
-    17880,
     35645,
-    1153110,
+    17880,
     14522,
-    381696,
+    26700,
     581,
+    1153110,
     11040,
     29339,
-    26700
+    381696
+   ]
+  },
+  {
+   "tmdb_id": 1893986,
+   "title": "Opoku",
+   "release_date": "2026-12-09",
+   "year": "2026",
+   "poster": null,
+   "runtime": 6,
+   "genres": [],
+   "imdb_id": null,
+   "popularity": 0.0,
+   "tmdb": null,
+   "imdb": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metacritic": null,
+   "letterboxd": null,
+   "letterboxd_url": null,
+   "plot": "Ghanaian vinyl collector Opoku travels from his record store in Busua to villages across the country to preserve the nation’s music history.",
+   "original_title": null,
+   "kw": [],
+   "people": [
+    101079,
+    6776687
+   ],
+   "recs": [
+    493106,
+    30586,
+    13576,
+    85697,
+    47559,
+    402529,
+    473334,
+    148980,
+    696157,
+    447829,
+    1022256,
+    537061
    ]
   }
  ]
